@@ -1,0 +1,2575 @@
+[
+  {
+    "id": "l1-001",
+    "level": 1,
+    "author": "Ernest Hemingway",
+    "source": "A Farewell to Arms",
+    "text": "The world breaks everyone, and afterward many are strong at the broken places.",
+    "thesis": "Hemingway says pain leaves scars, and scars are where people get strong.",
+    "topics": [
+      "suffering",
+      "courage"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that even though life can be tough and hurt us, we can become stronger because of it. It's about resilience and overcoming adversity.",
+      "subtle_reading": "The quote suggests that the process of being broken is not just about healing, but about being remade, with the broken places becoming the sources of strength, implying a transformation of the self. The use of 'strong at the broken places' implies a new kind of wholeness.",
+      "key_language": [
+        "breaks",
+        "strong at the broken places",
+        "afterward"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is about being strong without analyzing the 'broken places' phrase",
+        "Overlooking the implication that brokenness is a necessary step to becoming strong",
+        "Failing to consider the tension between being broken and becoming strong"
+      ]
+    }
+  },
+  {
+    "id": "l1-002",
+    "level": 1,
+    "author": "Mark Twain",
+    "source": "attributed",
+    "text": "The two most important days in your life are the day you are born and the day you find out why.",
+    "thesis": "Twain says being born is the easy part. You only really start living once you know what you're for.",
+    "topics": [
+      "meaning",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says the two most important days in life are when you're born and when you discover your purpose. It's about the significance of birth and finding one's purpose.",
+      "subtle_reading": "The quote highlights the contrast between the day you're born, which is given to you, and the day you find out why, which you must discover for yourself, suggesting that true importance lies in self-discovery. The use of 'find out why' implies a journey of questioning and exploration.",
+      "key_language": [
+        "born",
+        "find out why",
+        "your life"
+      ],
+      "common_traps": [
+        "Simply listing the two days without exploring their significance or relationship",
+        "Focusing only on the idea of purpose without considering the role of self-discovery",
+        "Overlooking the implied contrast between given circumstances and personal agency"
+      ]
+    }
+  },
+  {
+    "id": "l1-003",
+    "level": 1,
+    "author": "John Steinbeck",
+    "source": "East of Eden",
+    "text": "And now that you don't have to be perfect, you can be good.",
+    "thesis": "Steinbeck says chasing perfect stops you from being good. The two get in each other's way.",
+    "topics": [
+      "morality",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means it's okay to make mistakes and still be good. It's saying perfection is not required to be good.",
+      "subtle_reading": "The quote highlights the paradox that striving for perfection can actually hinder being good, implying that the relief from perfectionism allows for a more authentic and achievable form of goodness. The word 'now' suggests a turning point or a shift in perspective.",
+      "key_language": [
+        "perfect",
+        "good",
+        "now"
+      ],
+      "common_traps": [
+        "Simply stating that it's okay to make mistakes without exploring the implications of perfectionism",
+        "Failing to consider the significance of the word 'now' in the quote",
+        "Reducing the quote to a generic 'be yourself' message without analyzing the specific language"
+      ]
+    }
+  },
+  {
+    "id": "l1-004",
+    "level": 1,
+    "author": "Harper Lee",
+    "source": "To Kill a Mockingbird",
+    "text": "You never really understand a person until you consider things from his point of view.",
+    "thesis": "Lee says you can't judge a person until you stand where they stand.",
+    "topics": [
+      "perception",
+      "morality"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that to truly understand someone, you need to see things from their perspective. It's saying that empathy is key to understanding others.",
+      "subtle_reading": "The quote suggests that understanding is not a static state, but rather a process of consideration, implying that it requires ongoing effort and a willingness to revise one's own viewpoint. The phrase 'consider things from his point of view' highlights the active and deliberate nature of this process.",
+      "key_language": [
+        "consider",
+        "his point of view",
+        "until"
+      ],
+      "common_traps": [
+        "Reducing the quote to a simple 'be empathetic' message without exploring the implications of 'consider' as an active process",
+        "Overlooking the conditional nature of 'until' which suggests a threshold for true understanding",
+        "Failing to recognize the quote's emphasis on the individual's 'point of view' as a unique perspective that must be taken into account"
+      ]
+    }
+  },
+  {
+    "id": "l1-005",
+    "level": 1,
+    "author": "George Orwell",
+    "source": "1984",
+    "text": "Big Brother is watching you.",
+    "thesis": "Orwell says watching people is enough to control them. Nobody has to actually do anything.",
+    "topics": [
+      "power",
+      "society",
+      "fear"
+    ],
+    "interpretive": {
+      "obvious_reading": "The government is always monitoring its citizens. The quote is saying that a powerful figure, Big Brother, has total surveillance over the population.",
+      "subtle_reading": "The phrase 'is watching you' implies a personal and intimate level of observation, suggesting that the surveillance is not just about control, but also about invasion of personal space and identity. The use of 'you' specifically makes the reader feel directly targeted.",
+      "key_language": [
+        "Big Brother",
+        "watching you",
+        "is watching"
+      ],
+      "common_traps": [
+        "Simply stating the quote as a fact without analyzing its implications",
+        "Failing to consider the emotional impact of the word 'you' on the reader",
+        "Reducing the quote to a generic statement about government control without exploring the themes of privacy and identity"
+      ]
+    }
+  },
+  {
+    "id": "l1-006",
+    "level": 1,
+    "author": "F. Scott Fitzgerald",
+    "source": "The Great Gatsby",
+    "text": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+    "thesis": "Fitzgerald says the American Dream looks forward but really points back. You're chasing something already gone.",
+    "topics": [
+      "memory",
+      "time",
+      "illusion"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that despite our efforts to move forward, we are pulled back into the past. It's about how the past affects our present.",
+      "subtle_reading": "The use of 'boats against the current' and 'borne back ceaselessly' suggests a sense of futility and inevitability, highlighting the tension between human effort and the relentless pull of time. The phrase 'borne back' implies a loss of agency, as if the past is not just a memory, but a force that acts upon us.",
+      "key_language": [
+        "boats against the current",
+        "borne back ceaselessly",
+        "into the past"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is 'about the past' without analyzing the specific language or imagery used",
+        "Overemphasizing the idea of 'trying to move forward' without considering the futility implied by the image of boats against the current",
+        "Failing to consider the emotional and psychological implications of being 'borne back' into the past"
+      ]
+    }
+  },
+  {
+    "id": "l1-007",
+    "level": 1,
+    "author": "Jane Austen",
+    "source": "Pride and Prejudice",
+    "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+    "thesis": "Austen mocks marriage by treating it like a law of nature. The real subject is money.",
+    "topics": [
+      "society",
+      "love",
+      "gender"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that a single man with a lot of money is likely looking for a wife. It's a statement about societal expectations of wealthy bachelors.",
+      "subtle_reading": "The quote uses irony to comment on the social class system, highlighting how marriage is often driven by economic interests rather than love. The phrase 'universally acknowledged' suggests a level of societal complicity in this arrangement.",
+      "key_language": [
+        "universally acknowledged",
+        "good fortune",
+        "must be in want of a wife"
+      ],
+      "common_traps": [
+        "Simply restating the quote as a fact about marriage without considering the author's tone or social commentary",
+        "Failing to recognize the irony in the statement and taking it at face value",
+        "Overlooking the economic implications of 'good fortune' in the context of marriage"
+      ]
+    }
+  },
+  {
+    "id": "l1-008",
+    "level": 1,
+    "author": "Charles Dickens",
+    "source": "A Tale of Two Cities",
+    "text": "It was the best of times, it was the worst of times.",
+    "thesis": "Dickens says no age is purely good or bad. Both things happen at once, to different people.",
+    "topics": [
+      "time",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote describes a time period that has both good and bad qualities. It sets up a contrast between two opposing states of being.",
+      "subtle_reading": "The quote's use of parallel structure and repetition highlights the coexistence of these opposing states, suggesting a sense of simultaneity and interconnectedness. The phrase 'it was' is used twice, emphasizing the equal weight given to both 'best' and 'worst' times.",
+      "key_language": [
+        "best of times",
+        "worst of times",
+        "it was"
+      ],
+      "common_traps": [
+        "Simply stating the quote is about contrasts without analyzing the specific language used to create that contrast",
+        "Focusing only on the historical context without considering the literary devices used",
+        "Overlooking the implications of the repeated phrase 'it was' on the narrative's tone and themes"
+      ]
+    }
+  },
+  {
+    "id": "l1-009",
+    "level": 1,
+    "author": "Herman Melville",
+    "source": "Moby-Dick",
+    "text": "Call me Ishmael.",
+    "thesis": "Melville opens with a name the narrator picks for himself. The story tells you who he wants to be.",
+    "topics": [
+      "identity",
+      "language"
+    ],
+    "interpretive": {
+      "obvious_reading": "The narrator introduces himself as Ishmael. This is the opening line where the narrator tells us his name.",
+      "subtle_reading": "The use of 'Call me' instead of 'My name is' suggests a distance between the narrator's true identity and the name he offers, raising questions about the reliability of the narrator. The phrase 'Call me' also implies a request or invitation, drawing the reader into the narrative.",
+      "key_language": [
+        "Call me",
+        "Ishmael"
+      ],
+      "common_traps": [
+        "Simply stating the narrator's name without exploring the implications of the phrase 'Call me'",
+        "Failing to consider the narrative effects of the opening line",
+        "Overlooking the potential tension between the narrator's given name and his true identity"
+      ]
+    }
+  },
+  {
+    "id": "l1-010",
+    "level": 1,
+    "author": "Mary Shelley",
+    "source": "Frankenstein",
+    "text": "Beware; for I am fearless, and therefore powerful.",
+    "thesis": "Shelley says people with nothing left to lose are dangerous. Fear is what keeps society working.",
+    "topics": [
+      "fear",
+      "power"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is warning others to beware because they are fearless, which makes them powerful. This quote is saying that fearlessness leads to power.",
+      "subtle_reading": "The quote highlights the complex relationship between fearlessness and power, suggesting that the speaker's lack of fear is not just a personal trait, but a source of power that is perceived as a threat. The use of 'beware' implies that the speaker's power is not just a neutral state, but an active warning to others.",
+      "key_language": [
+        "Beware",
+        "fearless",
+        "powerful"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'the speaker is powerful because they are fearless' without exploring the implications of this statement",
+        "Overlooking the significance of the word 'beware' and its impact on the tone of the quote",
+        "Failing to consider the context of the quote within the novel and the character's motivations"
+      ]
+    }
+  },
+  {
+    "id": "l1-011",
+    "level": 1,
+    "author": "Nathaniel Hawthorne",
+    "source": "The Scarlet Letter",
+    "text": "No man, for any considerable period, can wear one face to himself and another to the multitude, without finally getting bewildered as to which may be the true.",
+    "thesis": "Hawthorne says you can't fake who you are for long. Eventually you forget which face was real.",
+    "topics": [
+      "identity",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says people can't pretend to be someone they're not for a long time without getting confused about their real identity. It claims that hiding your true self from others will eventually make you lose track of who you really are.",
+      "subtle_reading": "The quote suggests that the act of deception is not just about hiding the truth from others, but also about erasing the distinction between reality and performance, as indicated by the phrase 'without finally getting bewildered'. This implies that the self is not a fixed entity, but rather a product of social interactions and performances.",
+      "key_language": [
+        "one face",
+        "to himself",
+        "to the multitude",
+        "without finally getting bewildered"
+      ],
+      "common_traps": [
+        "Simply stating that honesty is the best policy without analyzing the psychological effects of deception",
+        "Focusing only on the idea of hiding the truth without considering the impact on one's sense of identity",
+        "Applying the quote to a generic situation without considering the historical and social context of The Scarlet Letter"
+      ]
+    }
+  },
+  {
+    "id": "l1-012",
+    "level": 1,
+    "author": "Ralph Waldo Emerson",
+    "source": "Self-Reliance",
+    "text": "To be great is to be misunderstood.",
+    "thesis": "Emerson says if everyone agrees with you, you probably haven't said anything new.",
+    "topics": [
+      "identity",
+      "knowledge"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that great people are often misunderstood by others. It suggests that being great comes with a cost of not being fully understood.",
+      "subtle_reading": "The quote implies that greatness is not just about being misunderstood, but also about embracing the inherent isolation that comes with it, as the word 'is' suggests a state of being that is inextricably linked to misunderstanding. The use of 'to be' instead of 'it means' or 'it happens' emphasizes the existential nature of greatness.",
+      "key_language": [
+        "To be",
+        "is",
+        "misunderstood"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'great people are often misunderstood' without exploring the existential implications, assuming 'great' refers only to fame or success, using the quote to justify one's own feelings of being misunderstood without considering the broader context of Emerson's philosophy"
+      ]
+    }
+  },
+  {
+    "id": "l1-013",
+    "level": 1,
+    "author": "Henry David Thoreau",
+    "source": "Walden",
+    "text": "The mass of men lead lives of quiet desperation.",
+    "thesis": "Thoreau says most people suffer in silence. The worst part is that nobody talks about it.",
+    "topics": [
+      "society",
+      "meaning",
+      "suffering"
+    ],
+    "interpretive": {
+      "obvious_reading": "Most people live unfulfilling lives. The quote claims that many men are unhappy with their lives.",
+      "subtle_reading": "The use of 'quiet desperation' suggests that this unhappiness is not openly acknowledged or expressed, implying a societal pressure to conceal true feelings. The word 'mass' also implies a collective, anonymous quality to this desperation.",
+      "key_language": [
+        "quiet desperation",
+        "mass of men"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'people are unhappy' without exploring the implications of 'quiet desperation', assuming 'desperation' means extreme or loud emotional displays, ignoring the significance of 'mass' in describing the scope of the issue"
+      ]
+    }
+  },
+  {
+    "id": "l1-014",
+    "level": 1,
+    "author": "Mark Twain",
+    "source": "The Adventures of Huckleberry Finn",
+    "text": "All right, then, I'll go to hell.",
+    "thesis": "Twain shows that real conscience sometimes means breaking the rules your town raised you with.",
+    "topics": [
+      "morality",
+      "courage",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is saying they will accept going to hell. The surface claim is about the speaker's willingness to face damnation.",
+      "subtle_reading": "The phrase 'All right, then' suggests a sense of resignation and defiance, implying the speaker feels forced into a choice. The use of 'then' indicates a consequence of previous events or arguments.",
+      "key_language": [
+        "All right, then",
+        "I'll go to hell"
+      ],
+      "common_traps": [
+        "Simply stating the speaker is being rebellious without analyzing the tone, assuming the speaker is eager to go to hell without considering the context of the resignation, reducing the quote to a generic statement of bravado"
+      ]
+    }
+  },
+  {
+    "id": "l1-015",
+    "level": 1,
+    "author": "Kate Chopin",
+    "source": "The Awakening",
+    "text": "She was becoming herself and daily casting aside that fictitious self which we assume like a garment with which to appear before the world.",
+    "thesis": "Chopin treats the social self as a costume. You find yourself by taking it off, not putting more on.",
+    "topics": [
+      "identity",
+      "self",
+      "gender"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says the main character is finding her true self and getting rid of the fake self she shows to others. She is becoming more authentic.",
+      "subtle_reading": "The use of 'garment' to describe the 'fictitious self' suggests that identity is something wearable and changeable, highlighting the tension between social performance and personal truth. This metaphor implies a constant negotiation between inner and outer selves.",
+      "key_language": [
+        "fictitious self",
+        "garment",
+        "appear before the world"
+      ],
+      "common_traps": [
+        "Simply stating that the character is 'finding herself' without analyzing the language, assuming 'fictitious self' is just a synonym for 'fake self' without considering its implications, reducing the quote to a generic statement about 'being true to oneself' without exploring the social context"
+      ]
+    }
+  },
+  {
+    "id": "l1-016",
+    "level": 1,
+    "author": "Stephen Crane",
+    "source": "The Red Badge of Courage",
+    "text": "He had been to touch the great death, and found that, after all, it was but the great death.",
+    "thesis": "Crane strips war of glory. Up close, dying isn't heroic. It's just dying.",
+    "topics": [
+      "mortality",
+      "illusion"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that death is just death, nothing special. It's about a character who has faced death and found it unremarkable.",
+      "subtle_reading": "The quote highlights the tension between the expectation of 'great death' and the reality of it being 'but the great death', suggesting a disillusionment with romanticized notions of mortality. The repetition of 'great death' emphasizes this letdown.",
+      "key_language": [
+        "great death",
+        "but",
+        "after all"
+      ],
+      "common_traps": [
+        "Saying the quote means the character is now fearless or unafraid of death without exploring the emotional implications",
+        "Overlooking the irony in the phrase 'great death' and its repeated use",
+        "Failing to consider how the quote undermines the idea of a heroic or meaningful death"
+      ]
+    }
+  },
+  {
+    "id": "l1-017",
+    "level": 1,
+    "author": "Jack London",
+    "source": "The Call of the Wild",
+    "text": "He was sounding the deeps of his nature, and of the parts of his nature that were deeper than he, going back into the womb of Time.",
+    "thesis": "London says civilization is a thin shell over something older. The dog grows by going backward, not forward.",
+    "topics": [
+      "nature",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The character is exploring his inner self and the parts of himself that are beyond his control. He is looking into his deepest nature.",
+      "subtle_reading": "The quote suggests that the character's nature is not just internal, but also connected to a larger, primal, and timeless force, implied by the phrase 'the womb of Time'. This connection blurs the line between individual identity and the universal.",
+      "key_language": [
+        "deeper than he",
+        "womb of Time",
+        "sounding the deeps"
+      ],
+      "common_traps": [
+        "Simply stating that the character is 'finding himself' without exploring the primal and timeless aspects, reducing the quote to a generic self-discovery narrative. Assuming 'the womb of Time' is just a poetic metaphor without considering its implications for the character's identity. Focusing only on the character's individual nature without considering the broader, universal context."
+      ]
+    }
+  },
+  {
+    "id": "l1-018",
+    "level": 1,
+    "author": "Edgar Allan Poe",
+    "source": "The Tell-Tale Heart",
+    "text": "True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad?",
+    "thesis": "Poe shows that insisting you're sane is the loudest way to prove you aren't. The defense gives the speaker away.",
+    "topics": [
+      "perception",
+      "illusion"
+    ],
+    "interpretive": {
+      "obvious_reading": "The narrator claims to be nervous but not mad. He's defending his sanity to someone who thinks he's insane.",
+      "subtle_reading": "The narrator's repetition of 'nervous' and emphasis on 'very, very dreadfully' suggests a performance of nervousness, possibly to distract from his true state. The language itself undermines his claim of sanity.",
+      "key_language": [
+        "nervous",
+        "very, very dreadfully",
+        "why will you say"
+      ],
+      "common_traps": [
+        "Simply taking the narrator's claim of sanity at face value without analyzing the language",
+        "Focusing only on the narrator's defense without considering the implications of his nervousness",
+        "Ignoring the potential irony in the narrator's words and tone"
+      ]
+    }
+  },
+  {
+    "id": "l1-019",
+    "level": 1,
+    "author": "Bram Stoker",
+    "source": "Dracula",
+    "text": "We learn from failure, not from success!",
+    "thesis": "Stoker says success teaches you nothing. Only losing forces you to think again.",
+    "topics": [
+      "knowledge"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that people learn more from their mistakes than from their achievements. It suggests that failure is a better teacher than success.",
+      "subtle_reading": "The quote's use of 'not from success' implies a binary opposition between failure and success, highlighting the idea that these two states are mutually exclusive and that one must choose to learn from one or the other. The exclamation mark also adds a sense of urgency to this choice.",
+      "key_language": [
+        "We learn",
+        "not from success",
+        "failure"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'failure is good' without exploring the implications of the binary opposition",
+        "Failing to consider the context of the quote within the novel Dracula and its potential relation to the character's experiences",
+        "Overlooking the emphatic tone conveyed by the exclamation mark"
+      ]
+    }
+  },
+  {
+    "id": "l1-020",
+    "level": 1,
+    "author": "Oscar Wilde",
+    "source": "The Picture of Dorian Gray",
+    "text": "The only way to get rid of a temptation is to yield to it.",
+    "thesis": "Wilde mocks Victorian self-control. Resisting only makes the desire louder. Giving in is what finally quiets it.",
+    "topics": [
+      "society",
+      "illusion"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote suggests that giving in to temptation is the best way to overcome it. It implies that resisting temptation is not effective and that yielding to it will make it go away.",
+      "subtle_reading": "The quote highlights the paradoxical nature of desire, where the act of yielding to temptation can be seen as both a surrender and a form of liberation, as it acknowledges the futility of resistance. The use of 'get rid of' implies a desire to be free from the temptation, rather than the temptation itself.",
+      "key_language": [
+        "yield to it",
+        "get rid of",
+        "temptation"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'give in to your desires', without exploring the complexities of the statement",
+        "Assuming the quote is advocating for reckless abandon, without considering the context of the novel",
+        "Overlooking the irony and paradox in Wilde's statement, and taking it at face value"
+      ]
+    }
+  },
+  {
+    "id": "l1-021",
+    "level": 1,
+    "author": "Charlotte Brontë",
+    "source": "Jane Eyre",
+    "text": "I am no bird; and no net ensnares me: I am a free human being with an independent will.",
+    "thesis": "Brontë refuses to be seen as fragile. Jane claims herself by rejecting the cage that other people built for her.",
+    "topics": [
+      "freedom",
+      "identity",
+      "gender"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker declares their independence and freedom. They assert that they are not trapped or restricted in any way.",
+      "subtle_reading": "The use of a bird and net as metaphors for freedom and entrapment suggests that the speaker's independence is not just a statement of fact, but also a rejection of societal expectations that seek to cage them. The phrase 'I am a free human being' is a deliberate contrast to the bird, emphasizing the speaker's autonomy as a fundamental aspect of their humanity.",
+      "key_language": [
+        "no bird",
+        "no net ensnares me",
+        "free human being"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'the speaker wants to be free' without analyzing the bird and net metaphors",
+        "Overlooking the significance of 'independent will' as a key aspect of the speaker's identity",
+        "Failing to consider the societal context in which the speaker's declaration of independence is made"
+      ]
+    }
+  },
+  {
+    "id": "l1-022",
+    "level": 1,
+    "author": "Emily Brontë",
+    "source": "Wuthering Heights",
+    "text": "He's more myself than I am. Whatever our souls are made of, his and mine are the same.",
+    "thesis": "Brontë says love isn't picking someone. It's spotting a piece of yourself in another body.",
+    "topics": [
+      "love",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker feels a deep connection with someone, suggesting they share a similar nature or soul. This person is so similar that the speaker feels they are more like themselves than they are.",
+      "subtle_reading": "The quote reveals the speaker's sense of identity fragmentation, as they imply that the other person is a more authentic version of themselves. The use of 'his and mine are the same' blurs the lines between individual identities.",
+      "key_language": [
+        "more myself",
+        "souls are made of",
+        "his and mine are the same"
+      ],
+      "common_traps": [
+        "Simply stating the speaker loves or identifies with the person without exploring the implications of 'more myself'",
+        "Overlooking the tension between the speaker's identity and the other person's, reducing it to a generic 'deep connection'",
+        "Failing to consider how the quote challenges traditional notions of individual identity and selfhood"
+      ]
+    }
+  },
+  {
+    "id": "l1-023",
+    "level": 1,
+    "author": "Leo Tolstoy",
+    "source": "Anna Karenina",
+    "text": "Happy families are all alike; every unhappy family is unhappy in its own way.",
+    "thesis": "Tolstoy says joy looks the same everywhere. Pain is what gives a family its shape.",
+    "topics": [
+      "suffering",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that happy families are similar, but unhappy families are unique in their problems. It's making a general statement about the nature of happiness and unhappiness in families.",
+      "subtle_reading": "The quote highlights the idea that unhappiness is inherently particular and individual, implying that it's rooted in the specific complexities and flaws of each family, whereas happiness is a more general and perhaps superficial state. The use of 'alike' and 'its own way' emphasizes this contrast.",
+      "key_language": [
+        "alike",
+        "its own way",
+        "unhappy"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'happy families are the same, unhappy ones are different', without exploring the implications of this contrast",
+        "Assuming the quote is making a moral judgment about happy or unhappy families, rather than observing a pattern",
+        "Applying the quote too broadly, without considering the specific context of family relationships"
+      ]
+    }
+  },
+  {
+    "id": "l1-024",
+    "level": 1,
+    "author": "Fyodor Dostoevsky",
+    "source": "Crime and Punishment",
+    "text": "Pain and suffering are always inevitable for a large intelligence and a deep heart.",
+    "thesis": "Dostoevsky says feeling deeply costs you. A bigger heart means a bigger bill.",
+    "topics": [
+      "suffering",
+      "knowledge"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that smart and sensitive people will always experience pain and suffering. It claims that having a large intelligence and a deep heart leads to inevitable hardship.",
+      "subtle_reading": "The quote suggests that the capacity for intense feeling and thought is inextricably linked with the experience of pain, implying that emotional depth and intellectual complexity are rooted in vulnerability. The use of 'always inevitable' emphasizes the idea that suffering is not just a possible outcome, but a necessary one.",
+      "key_language": [
+        "large intelligence",
+        "deep heart",
+        "always inevitable"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'smart people suffer' without exploring the implications of 'inevitable' suffering",
+        "Failing to consider how the quote relates to the novel's themes of morality and redemption",
+        "Overlooking the emotional connotations of 'pain and suffering' and reducing the quote to a simplistic statement about intelligence and heart"
+      ]
+    }
+  },
+  {
+    "id": "l1-025",
+    "level": 1,
+    "author": "Victor Hugo",
+    "source": "Les Misérables",
+    "text": "To love another person is to see the face of God.",
+    "thesis": "Hugo says you don't find God in church. You find God in really seeing another person.",
+    "topics": [
+      "love",
+      "faith"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that loving someone allows you to experience God's presence. It's saying that love is a way to connect with a higher power.",
+      "subtle_reading": "The quote suggests that the face of God is not just a metaphor for divine presence, but a physical and human manifestation that can be seen in the person you love. The use of 'face' implies a tangible and intimate connection.",
+      "key_language": [
+        "see the face",
+        "of God",
+        "To love"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'love is divine' without exploring the implications of 'seeing' God's face",
+        "Overemphasizing the religious aspect without considering the human connection",
+        "Failing to consider the significance of 'face' as a symbol of intimacy and vulnerability"
+      ]
+    }
+  },
+  {
+    "id": "l1-026",
+    "level": 1,
+    "author": "Anton Chekhov",
+    "source": "letters",
+    "text": "Don't tell me the moon is shining; show me the glint of light on broken glass.",
+    "thesis": "Chekhov says don't tell readers what something means. Show them a detail that makes them feel it.",
+    "topics": [
+      "art",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that instead of just telling someone something, you should show them through action or description. It's about the importance of showing rather than telling.",
+      "subtle_reading": "The quote highlights the value of specificity and detail in description, as the 'glint of light on broken glass' is a unique and evocative image that reveals the moon's shine in a particular way. The use of 'broken glass' also suggests that the truth is often fragmented or imperfect.",
+      "key_language": [
+        "glint of light",
+        "broken glass",
+        "show me"
+      ],
+      "common_traps": [
+        "Simply restating the 'show don't tell' rule without analyzing the specific imagery used",
+        "Ignoring the significance of 'broken glass' as a metaphor for fragmented truth",
+        "Applying the quote too broadly without considering the context of descriptive writing"
+      ]
+    }
+  },
+  {
+    "id": "l1-027",
+    "level": 1,
+    "author": "Mark Twain",
+    "source": "Pudd'nhead Wilson",
+    "text": "Courage is resistance to fear, mastery of fear—not absence of fear.",
+    "thesis": "Twain says brave people are scared too. They just act anyway.",
+    "topics": [
+      "courage",
+      "fear"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that courage is about overcoming fear, not being fearless. It claims that courage involves dealing with fear, not being without it.",
+      "subtle_reading": "The quote highlights the distinction between 'resistance' and 'mastery', suggesting a nuanced relationship between courage and fear, where one must actively work to control fear. The use of 'not absence of fear' emphasizes that courage is not the elimination of fear, but a specific response to it.",
+      "key_language": [
+        "resistance to fear",
+        "mastery of fear",
+        "not absence of fear"
+      ],
+      "common_traps": [
+        "Simply stating that courage is good and fear is bad without exploring the relationship between them",
+        "Assuming 'mastery of fear' means complete elimination of fear",
+        "Failing to consider the implications of 'resistance' as an ongoing process"
+      ]
+    }
+  },
+  {
+    "id": "l1-028",
+    "level": 1,
+    "author": "Walt Whitman",
+    "source": "Song of Myself",
+    "text": "I am large, I contain multitudes.",
+    "thesis": "Whitman says being whole means being contradictory. The tidy version of you is the smaller one.",
+    "topics": [
+      "identity",
+      "self"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is saying they have many different parts or personalities. They are describing themselves as complex and multifaceted.",
+      "subtle_reading": "The phrase 'I contain multitudes' suggests a blurring of boundaries between the individual self and the external world, implying a fluid and expansive sense of identity. The use of 'contain' also implies a sense of holding or embracing these multitudes, rather than being fragmented by them.",
+      "key_language": [
+        "large",
+        "contain",
+        "multitudes"
+      ],
+      "common_traps": [
+        "Simply restating the idea of complexity without exploring the implications of 'contain', misinterpreting 'large' as solely physical or literal, reducing the quote to a vague statement of individuality without considering the poetic and philosophical context"
+      ]
+    }
+  },
+  {
+    "id": "l1-029",
+    "level": 1,
+    "author": "Henry James",
+    "source": "The Portrait of a Lady",
+    "text": "It has made me better, loving you... it has made me wiser, and easier, and brighter.",
+    "thesis": "James says love teaches you. It doesn't replace who you are. It grows the person already there.",
+    "topics": [
+      "love",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "Loving someone has improved the speaker's life and character. The speaker claims that love has had a positive impact on them.",
+      "subtle_reading": "The quote suggests that the speaker's sense of self has been transformed by love, with the use of 'easier' and 'brighter' implying a newfound lightness and clarity. The speaker's tone implies a sense of surprise and gratitude at this transformation.",
+      "key_language": [
+        "better",
+        "easier",
+        "brighter"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'love is good' without analyzing the specific adjectives used",
+        "Overlooking the potential irony or complexity in the speaker's tone",
+        "Failing to consider the context of the novel and the speaker's relationship"
+      ]
+    }
+  },
+  {
+    "id": "l1-030",
+    "level": 1,
+    "author": "Willa Cather",
+    "source": "My Ántonia",
+    "text": "Some memories are realities, and are better than anything that can ever happen to one again.",
+    "thesis": "Cather says memory can beat real life. The past gets a shape the present never has.",
+    "topics": [
+      "memory",
+      "time"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says some memories are more significant and better than future experiences. It values the past over the present or future.",
+      "subtle_reading": "The quote suggests that memories can be a kind of reality that surpasses actual events, implying a complex relationship between experience and recollection. The phrase 'can ever happen to one again' implies a sense of irreversibility and loss.",
+      "key_language": [
+        "realities",
+        "better than anything",
+        "can ever happen to one again"
+      ],
+      "common_traps": [
+        "Simply stating that the past is important without exploring the idea of memories as 'realities', restating the quote without analyzing the comparison between memories and future events, assuming the quote is only about nostalgia without considering the philosophical implications of experience and recollection"
+      ]
+    }
+  },
+  {
+    "id": "l1-031",
+    "level": 1,
+    "author": "Edith Wharton",
+    "source": "The Age of Innocence",
+    "text": "There are two ways of spreading light: to be the candle or the mirror that reflects it.",
+    "thesis": "Wharton says not everyone has to be the source. Reflecting someone else's light still counts as light.",
+    "topics": [
+      "identity",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says there are two ways to share light with others, by being a source of light or by reflecting it. It's about how people can spread positivity and inspiration.",
+      "subtle_reading": "The quote highlights the tension between being an original source and a secondary reflection, suggesting that both have value in illuminating the world. The use of 'candle' and 'mirror' implies a distinction between generating and redirecting light.",
+      "key_language": [
+        "candle",
+        "mirror",
+        "reflects"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'we can inspire others in two ways' without exploring the candle and mirror as distinct roles",
+        "Overlooking the implication that being a 'mirror' is a valid and potentially powerful way to spread light, not just a secondary option",
+        "Failing to consider the symbolic meanings of light, candles, and mirrors in the context of the novel"
+      ]
+    }
+  },
+  {
+    "id": "l1-032",
+    "level": 1,
+    "author": "Joseph Conrad",
+    "source": "Heart of Darkness",
+    "text": "We live as we dream—alone.",
+    "thesis": "Conrad says nobody really shares an inner life with you. Consciousness is a solo trip.",
+    "topics": [
+      "identity",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says people are isolated in life, just like in their dreams. It claims that humans are fundamentally alone.",
+      "subtle_reading": "The quote's use of 'dream' suggests that our waking lives are shaped by the same forces that govern our subconscious, implying a blurring of reality and fantasy. The word 'alone' is also significant because it's a state that's both a fact of existence and a product of our own perceptions.",
+      "key_language": [
+        "dream",
+        "alone",
+        "we live"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is 'deep' or 'sad' without analyzing the language, misinterpreting 'alone' as a purely physical state rather than an emotional or existential one, reducing the quote to a generic statement about human nature without considering the context of Heart of Darkness"
+      ]
+    }
+  },
+  {
+    "id": "l1-033",
+    "level": 1,
+    "author": "Theodore Dreiser",
+    "source": "Sister Carrie",
+    "text": "Among the forces which sweep and play throughout the universe, untutored man is but a wisp in the wind.",
+    "thesis": "Dreiser says people without education get pushed around by forces they can't even name.",
+    "topics": [
+      "knowledge",
+      "power"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that humans are insignificant compared to the powerful forces of the universe. It claims that people are weak and vulnerable.",
+      "subtle_reading": "The use of 'untutored man' suggests that Dreiser is highlighting the contrast between natural, uneducated human instinct and the larger cosmic forces, implying a loss of innocence or a disconnection from nature. The phrase 'wisp in the wind' also implies a sense of fleeting existence.",
+      "key_language": [
+        "untutored man",
+        "wisp in the wind",
+        "sweep and play"
+      ],
+      "common_traps": [
+        "Simply stating that the quote means humans are small, without exploring the specific language or implications",
+        "Focusing only on the idea of powerful forces without considering the significance of 'untutored man'",
+        "Overemphasizing the pessimism of the quote without acknowledging the potential for a more nuanced commentary on human existence"
+      ]
+    }
+  },
+  {
+    "id": "l1-034",
+    "level": 1,
+    "author": "Sinclair Lewis",
+    "source": "Babbitt",
+    "text": "He was beefily, dimly aware of the gold-toothed grin of a stranger.",
+    "thesis": "Lewis paints the middle-class mind as numbed. Comfort dulls everything sharp.",
+    "topics": [
+      "society",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote describes a character's vague awareness of a stranger's smile. It tells us the character notices someone he doesn't know.",
+      "subtle_reading": "The use of 'beefily' and 'dimly' suggests the character's perception is clouded by his own coarseness and lack of insight, implying a critique of his middle-class values. The focus on the 'gold-toothed grin' may indicate the character's awareness of social status.",
+      "key_language": [
+        "beefily",
+        "dimly",
+        "gold-toothed grin"
+      ],
+      "common_traps": [
+        "Simply stating the character is aware of the stranger without exploring the implications of 'beefily' and 'dimly', Restating the quote as 'the character saw a stranger smile' without analyzing the descriptive language, Assuming 'gold-toothed grin' is just a neutral detail without considering its potential social connotations"
+      ]
+    }
+  },
+  {
+    "id": "l1-035",
+    "level": 1,
+    "author": "Sherwood Anderson",
+    "source": "Winesburg, Ohio",
+    "text": "The whole world was alive with whispered messages.",
+    "thesis": "Anderson says ordinary life is loaded with meaning. Most people are too busy to hear it.",
+    "topics": [
+      "perception",
+      "meaning"
+    ],
+    "interpretive": {
+      "obvious_reading": "The world is full of secret messages. The quote suggests that there are hidden communications all around us.",
+      "subtle_reading": "The use of 'whispered' implies a sense of intimacy and quiet urgency, suggesting that these messages are not just random noise, but rather a constant, gentle hum of human connection. The phrase 'the whole world was alive' implies a sense of unified, vibrant energy.",
+      "key_language": [
+        "whispered",
+        "alive",
+        "whole world"
+      ],
+      "common_traps": [
+        "Simply stating that the world is 'full of messages' without exploring the significance of 'whispered', misinterpreting 'alive' to mean only 'busy' or 'active', reducing the quote to a vague statement about 'the power of communication' without considering the specific imagery used."
+      ]
+    }
+  },
+  {
+    "id": "l1-036",
+    "level": 1,
+    "author": "Booker T. Washington",
+    "source": "Up from Slavery",
+    "text": "I have learned that success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome.",
+    "thesis": "Washington says success isn't where you ended up. It's how far you came.",
+    "topics": [
+      "ambition",
+      "suffering"
+    ],
+    "interpretive": {
+      "obvious_reading": "Success is not just about achieving a high position in life, but also about overcoming challenges. The quote says that overcoming obstacles is a key measure of success.",
+      "subtle_reading": "The quote implies that the value of success lies not in the end result, but in the process of overcoming obstacles, suggesting that the journey itself is what defines success. The use of 'measured' also implies a deliberate evaluation of one's progress.",
+      "key_language": [
+        "measured",
+        "obstacles",
+        "position",
+        "reached"
+      ],
+      "common_traps": [
+        "Simply restating the quote without analyzing the implications of 'measured' and 'obstacles', Failing to consider how the quote's emphasis on the journey over the destination relates to the broader themes of the book, Reducing the quote to a generic 'hard work leads to success' message without exploring the specific context of overcoming obstacles"
+      ]
+    }
+  },
+  {
+    "id": "l1-037",
+    "level": 1,
+    "author": "Frederick Douglass",
+    "source": "Narrative",
+    "text": "Once you learn to read, you will be forever free.",
+    "thesis": "Douglass says once you can read, no one can lock your mind back up.",
+    "topics": [
+      "freedom",
+      "knowledge",
+      "race"
+    ],
+    "interpretive": {
+      "obvious_reading": "This quote means that learning to read brings freedom. It says reading is a key to being free forever.",
+      "subtle_reading": "The quote implies that freedom is not just a one-time event, but a continuous state that reading maintains. The word 'forever' suggests a lasting impact of literacy.",
+      "key_language": [
+        "learn to read",
+        "forever free"
+      ],
+      "common_traps": [
+        "Simply stating that reading is important without explaining why it brings freedom",
+        "Not considering the historical context of Frederick Douglass' own journey to literacy",
+        "Overlooking the significance of the word 'forever' in the quote"
+      ]
+    }
+  },
+  {
+    "id": "l1-038",
+    "level": 1,
+    "author": "W.E.B. Du Bois",
+    "source": "The Souls of Black Folk",
+    "text": "It is a peculiar sensation, this double-consciousness, this sense of always looking at one's self through the eyes of others.",
+    "thesis": "Du Bois names a kind of pain Black Americans carry: always seeing yourself through eyes that don't like what they see.",
+    "topics": [
+      "identity",
+      "race",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote describes feeling like you're seeing yourself from two different perspectives at the same time. It's about being aware of how others see you and how that affects your own self-image.",
+      "subtle_reading": "The quote highlights the tension between internal self-awareness and external perception by using the phrase 'through the eyes of others', which suggests that one's own identity is always mediated by the gaze of others. The word 'peculiar' also implies a sense of discomfort or unease with this double-consciousness.",
+      "key_language": [
+        "double-consciousness",
+        "through the eyes of others",
+        "peculiar sensation"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is about identity without analyzing the specific language used, misinterpreting 'double-consciousness' as just being self-aware without considering the social aspect, reducing the quote to a generic statement about 'how others see us' without exploring the power dynamics implied by 'the eyes of others'"
+      ]
+    }
+  },
+  {
+    "id": "l1-039",
+    "level": 1,
+    "author": "Thomas Paine",
+    "source": "Common Sense",
+    "text": "These are the times that try men's souls.",
+    "thesis": "Paine says crisis shows who you really are. Easy loyalty isn't loyalty.",
+    "topics": [
+      "courage",
+      "duty"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that difficult times test people's courage and resolve. It's saying that hard times challenge people.",
+      "subtle_reading": "The use of 'try' instead of 'test' implies a process of refinement or purification, suggesting that the difficult times are not just a challenge, but an opportunity for souls to be proven or strengthened. The quote's focus on 'men's souls' also implies a spiritual or moral dimension to the struggle.",
+      "key_language": [
+        "try",
+        "men's souls"
+      ],
+      "common_traps": [
+        "Simply using the quote to make a generic statement about hardship without analyzing the specific language or historical context",
+        "Overlooking the spiritual connotations of 'souls' and reducing the quote to a purely secular statement",
+        "Failing to consider the implications of 'try' as a verb that implies a transformative process"
+      ]
+    }
+  },
+  {
+    "id": "l1-040",
+    "level": 1,
+    "author": "Abraham Lincoln",
+    "source": "Gettysburg Address",
+    "text": "Government of the people, by the people, for the people, shall not perish from the earth.",
+    "thesis": "Lincoln treats democracy as fragile. The war is fought so it doesn't die.",
+    "topics": [
+      "freedom",
+      "society",
+      "duty"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that a government run by its people will last forever. It claims democracy is strong and enduring.",
+      "subtle_reading": "The quote's use of 'shall not perish' implies a sense of fragility, suggesting that the survival of democracy is not guaranteed without effort. The phrase 'from the earth' also implies a universal scope, emphasizing the global importance of this ideal.",
+      "key_language": [
+        "of the people",
+        "by the people",
+        "for the people",
+        "shall not perish"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'democracy is good' without analyzing its specific language or implications",
+        "Failing to consider the historical context of the Gettysburg Address and the Civil War",
+        "Overlooking the quote's emphasis on the active role of citizens in preserving democracy"
+      ]
+    }
+  },
+  {
+    "id": "l2-001",
+    "level": 2,
+    "author": "Robert Frost",
+    "source": "Stopping by Woods on a Snowy Evening",
+    "text": "The woods are lovely, dark and deep, / But I have promises to keep, / And miles to go before I sleep.",
+    "thesis": "Frost shows giving up as something beautiful. The woods are dangerous because they're tempting.",
+    "topics": [
+      "mortality",
+      "duty",
+      "illusion"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is drawn to the woods but has responsibilities to attend to. The quote is about the contrast between desire and duty.",
+      "subtle_reading": "The use of 'but' and 'and' creates a sense of tension between the speaker's attraction to the woods and their obligations, highlighting the complexity of prioritizing responsibilities over personal desires. The phrase 'miles to go' also implies a long and difficult journey ahead, underscoring the speaker's sense of duty.",
+      "key_language": [
+        "lovely, dark and deep",
+        "But",
+        "And",
+        "miles to go"
+      ],
+      "common_traps": [
+        "Simply stating the woods are pretty without analyzing the word 'lovely', misinterpreting 'promises to keep' as only referring to literal obligations, reducing the poem to a simplistic choice between nature and duty without exploring the speaker's emotional state"
+      ]
+    }
+  },
+  {
+    "id": "l2-002",
+    "level": 2,
+    "author": "Robert Frost",
+    "source": "The Road Not Taken",
+    "text": "Two roads diverged in a wood, and I— / I took the one less traveled by, / And that has made all the difference.",
+    "thesis": "Frost mocks the way we turn random choices into destiny. The speaker only calls the road less traveled after the fact.",
+    "topics": [
+      "memory",
+      "illusion",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker chose a less popular path in life and it had a significant impact. The quote suggests that taking the road less traveled by leads to a better outcome.",
+      "subtle_reading": "The speaker's use of 'I' at the beginning of the poem emphasizes individuality, and the pause before 'I took the one less traveled by' introduces a sense of hesitation, highlighting the complexity of the decision. The phrase 'that has made all the difference' can also be seen as ambiguous, leaving the nature of the difference unclear.",
+      "key_language": [
+        "I",
+        "less traveled by",
+        "all the difference"
+      ],
+      "common_traps": [
+        "Simply stating that the poem is about making choices without analyzing the language or tone",
+        "Assuming the 'difference' is automatically positive without considering the speaker's tone or the poem's context",
+        "Focusing only on the last line without considering how it relates to the rest of the poem"
+      ]
+    }
+  },
+  {
+    "id": "l2-003",
+    "level": 2,
+    "author": "Emily Dickinson",
+    "source": "Hope is the thing with feathers",
+    "text": "Hope is the thing with feathers / That perches in the soul, / And sings the tune without the words, / And never stops at all.",
+    "thesis": "Dickinson paints hope as a wild bird that sings no matter what. It doesn't wait for good news.",
+    "topics": [
+      "hope"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says hope is a gentle and constant presence in our lives. It describes hope as a soothing and persistent feeling that stays with us.",
+      "subtle_reading": "The use of a bird as a metaphor for hope suggests it has a life of its own, separate from our conscious thoughts, and its song is wordless, implying hope can be felt without being fully understood. The image of perching in the soul implies a delicate balance between hope and despair.",
+      "key_language": [
+        "thing with feathers",
+        "perches in the soul",
+        "sings the tune without the words"
+      ],
+      "common_traps": [
+        "Simply stating that hope is a positive feeling without analyzing the bird metaphor",
+        "Overlooking the significance of the wordless song and its implications for the nature of hope",
+        "Failing to consider the tension between the gentle image of the bird and the idea that it never stops, implying a relentless quality to hope"
+      ]
+    }
+  },
+  {
+    "id": "l2-004",
+    "level": 2,
+    "author": "Emily Dickinson",
+    "source": "Because I could not stop for Death",
+    "text": "Because I could not stop for Death— / He kindly stopped for me— / The Carriage held but just Ourselves— / And Immortality.",
+    "thesis": "Dickinson makes death polite. The scary part is that he shows up dressed like a gentleman.",
+    "topics": [
+      "mortality",
+      "time"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is saying that Death stopped for them and they are now together with Immortality. The poem is about the speaker's encounter with Death.",
+      "subtle_reading": "The poem explores the idea of mortality and eternity through the polite and courteous actions of Death, highlighting the speaker's transition from a busy life to an eternal state. The use of 'kindly' and 'The Carriage held but just Ourselves' creates an intimate and exclusive atmosphere.",
+      "key_language": [
+        "kindly",
+        "The Carriage held but just Ourselves",
+        "Immortality"
+      ],
+      "common_traps": [
+        "Simply restating the poem's theme of death without analyzing the unique tone and language used",
+        "Overlooking the significance of Death's 'kindly' action and its implications on the speaker's experience",
+        "Failing to consider the role of 'Immortality' as a character or concept in the poem"
+      ]
+    }
+  },
+  {
+    "id": "l2-005",
+    "level": 2,
+    "author": "William Shakespeare",
+    "source": "Sonnet 18",
+    "text": "Shall I compare thee to a summer's day? / Thou art more lovely and more temperate.",
+    "thesis": "Shakespeare says nature fades but the poem doesn't. The beloved lives because the writing keeps her alive.",
+    "topics": [
+      "art",
+      "mortality",
+      "love"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker says the person they are addressing is more beautiful and pleasant than a summer day. This quote is a romantic comparison between a loved one and a summer day.",
+      "subtle_reading": "The speaker's use of 'temperate' to describe the beloved suggests that summer days, though lovely, can be extreme or unbalanced, implying the beloved's beauty is not just greater but also more stable and enduring. The comparison is not just about beauty, but about the fleeting nature of summer.",
+      "key_language": [
+        "summer's day",
+        "more lovely",
+        "more temperate"
+      ],
+      "common_traps": [
+        "Simply restating the comparison without exploring the implications of 'temperate', misinterpreting 'temperate' to only mean 'calm' without considering its full connotations, assuming the comparison is solely about beauty without considering the themes of impermanence and endurance."
+      ]
+    }
+  },
+  {
+    "id": "l2-006",
+    "level": 2,
+    "author": "William Shakespeare",
+    "source": "Macbeth",
+    "text": "Out, out, brief candle! Life's but a walking shadow, a poor player that struts and frets his hour upon the stage and then is heard no more.",
+    "thesis": "Shakespeare collapses ambition into nothing. Macbeth chased meaning his whole life, then saw there wasn't any.",
+    "topics": [
+      "mortality",
+      "meaning",
+      "ambition"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says life is short and meaningless. It compares life to a brief performance on a stage.",
+      "subtle_reading": "The use of 'brief candle' and 'walking shadow' suggests life is fragile and lacks substance, while the 'poor player' implies a sense of inauthenticity in human existence. The phrase 'struts and frets' highlights the performative nature of human life, where people try to make an impact but ultimately fail to leave a lasting impression.",
+      "key_language": [
+        "brief candle",
+        "walking shadow",
+        "struts and frets"
+      ],
+      "common_traps": [
+        "Simply restating the quote's surface claim about life being short without exploring the imagery, reducing the quote to a generic statement about mortality, failing to consider the theatrical metaphors and their implications for human existence"
+      ]
+    }
+  },
+  {
+    "id": "l2-007",
+    "level": 2,
+    "author": "William Shakespeare",
+    "source": "Hamlet",
+    "text": "There is nothing either good or bad, but thinking makes it so.",
+    "thesis": "Shakespeare says the mind invents good and evil. The world doesn't supply them.",
+    "topics": [
+      "morality",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that things are not inherently good or bad, it's our thoughts that make them seem that way. This means our perspective shapes our perception of reality.",
+      "subtle_reading": "The quote highlights the role of cognitive framing in shaping our moral judgments, implying that our thoughts can be both the source of value and the source of error. The phrase 'but thinking makes it so' suggests a self-referential loop where our thoughts validate their own constructions.",
+      "key_language": [
+        "nothing",
+        "but thinking",
+        "makes it so"
+      ],
+      "common_traps": [
+        "Overlooking the word 'but' and reading the quote as a simple statement about subjectivity",
+        "Failing to consider the implications of 'thinking' as an active process that constructs reality",
+        "Reducing the quote to a simplistic 'it's all about perspective' without exploring the complexities of perception and judgment"
+      ]
+    }
+  },
+  {
+    "id": "l2-008",
+    "level": 2,
+    "author": "William Shakespeare",
+    "source": "As You Like It",
+    "text": "All the world's a stage, / And all the men and women merely players.",
+    "thesis": "Shakespeare says the roles you play aren't covering a real self. They are the self.",
+    "topics": [
+      "identity",
+      "illusion",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says life is like a theater where people play roles. It compares the world to a stage and people to actors.",
+      "subtle_reading": "The quote suggests that identity is performative, implying that people's roles in life are not fixed, but rather scripted and acted out. The use of 'merely' before 'players' underscores the tension between authenticity and performance.",
+      "key_language": [
+        "All the world's a stage",
+        "merely players"
+      ],
+      "common_traps": [
+        "Simply restating the stage and players metaphor without exploring its implications for identity or reality",
+        "Overlooking the significance of 'merely' in diminishing the agency of the players",
+        "Failing to consider the quote's context within the play and its potential commentary on social class and status"
+      ]
+    }
+  },
+  {
+    "id": "l2-009",
+    "level": 2,
+    "author": "William Wordsworth",
+    "source": "I Wandered Lonely as a Cloud",
+    "text": "I wandered lonely as a cloud / That floats on high o'er vales and hills.",
+    "thesis": "Wordsworth says you have to be alone to really see nature. A crowd blocks the view.",
+    "topics": [
+      "nature",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is comparing themselves to a cloud, saying they feel lonely and free. The speaker is describing their carefree state of mind while wandering in nature.",
+      "subtle_reading": "The use of 'wanders' and 'floats' suggests a tension between the speaker's agency and the cloud's passive movement, highlighting the complex relationship between the self and nature. The word 'lonely' also implies the speaker's emotional state is not entirely carefree.",
+      "key_language": [
+        "lonely",
+        "wanders",
+        "floats"
+      ],
+      "common_traps": [
+        "Simply stating the comparison between the speaker and the cloud without exploring its implications",
+        "Overlooking the potential contrast between the speaker's emotional state and the serene natural setting",
+        "Failing to consider the significance of the cloud's movement in relation to the speaker's wandering"
+      ]
+    }
+  },
+  {
+    "id": "l2-010",
+    "level": 2,
+    "author": "Samuel Taylor Coleridge",
+    "source": "The Rime of the Ancient Mariner",
+    "text": "Water, water, every where, / Nor any drop to drink.",
+    "thesis": "Coleridge punishes the Mariner by surrounding him with what he can't have. Plenty without access is its own hell.",
+    "topics": [
+      "suffering",
+      "faith"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is surrounded by water but cannot drink any of it. This quote highlights the contrast between abundance and scarcity.",
+      "subtle_reading": "The repetition of 'water' and the use of 'every where' emphasizes the overwhelming presence of water, while 'Nor any drop to drink' suggests a desperate longing that is thwarted by circumstance, revealing the psychological toll of the mariner's situation.",
+      "key_language": [
+        "Water, water",
+        "every where",
+        "Nor any drop to drink"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'there is water but the speaker is thirsty', without exploring the emotional or psychological implications",
+        "Focusing only on the literal meaning of the words without considering the poetic devices used",
+        "Overlooking the significance of the mariner's situation and the quote's place within the larger narrative"
+      ]
+    }
+  },
+  {
+    "id": "l2-011",
+    "level": 2,
+    "author": "John Keats",
+    "source": "Ode on a Grecian Urn",
+    "text": "Beauty is truth, truth beauty,—that is all / Ye know on earth, and all ye need to know.",
+    "thesis": "Keats says beauty isn't decoration. Beauty is the truth, and nothing else is.",
+    "topics": [
+      "art",
+      "knowledge"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that beauty and truth are the same thing and that's all we need to know. It claims that beauty is the ultimate truth we can understand.",
+      "subtle_reading": "The quote's use of 'all ye know' and 'all ye need to know' suggests a limitation on human knowledge, implying that our understanding of beauty and truth is bound by our earthly experience. The phrase 'that is all' also implies a sense of finality and simplicity.",
+      "key_language": [
+        "Beauty is truth",
+        "all ye know",
+        "that is all"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'beauty equals truth' without exploring the implications of this equation",
+        "Ignoring the context of the Grecian Urn and the poem's themes of mortality and the transience of human experience",
+        "Overlooking the significance of the dash and the caesura in the quote, which separates and connects the two clauses"
+      ]
+    }
+  },
+  {
+    "id": "l2-012",
+    "level": 2,
+    "author": "Percy Bysshe Shelley",
+    "source": "Ozymandias",
+    "text": "Look on my Works, ye Mighty, and despair! / Nothing beside remains.",
+    "thesis": "Shelley uses one buried statue to mock every empire. The boast meant to humble future kings ends up humbling the king who wrote it.",
+    "topics": [
+      "power",
+      "time",
+      "mortality"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that a powerful ruler's creations will last forever and make others feel hopeless. It claims that only the ruler's works will remain.",
+      "subtle_reading": "The quote actually highlights the irony of a long-forgotten ruler's boastful claim, as the surrounding environment is desolate and the statue is crumbling, suggesting that even the greatest works will eventually decay. The phrase 'Nothing beside remains' underscores the contrast between the ruler's grandiose statement and the reality of decline.",
+      "key_language": [
+        "Works",
+        "despair",
+        "Nothing beside remains"
+      ],
+      "common_traps": [
+        "Simply restating the quote as a statement of pride without considering the ironic context, misinterpreting 'despair' as a positive emotion, assuming the quote is solely about the power of art without considering the historical and environmental context"
+      ]
+    }
+  },
+  {
+    "id": "l2-013",
+    "level": 2,
+    "author": "Lord Byron",
+    "source": "She Walks in Beauty",
+    "text": "She walks in beauty, like the night / Of cloudless climes and starry skies.",
+    "thesis": "Byron locates beauty in balance, not extremes. Dark and light together make her glow.",
+    "topics": [
+      "love",
+      "art"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote describes a woman's beauty by comparing her to a beautiful night scene. It suggests she is lovely and radiant, like the night sky with stars.",
+      "subtle_reading": "The comparison to 'cloudless climes and starry skies' implies a beauty that is not just visually pleasing, but also serene and untroubled, with the word 'cloudless' specifically suggesting an absence of turmoil. The use of 'night' as a backdrop for beauty also subtly underscores the mysterious and often unseen aspects of beauty.",
+      "key_language": [
+        "cloudless",
+        "starry skies",
+        "night"
+      ],
+      "common_traps": [
+        "Simply stating the woman is beautiful without analyzing the comparison, merely restating the quote without exploring the implications of 'cloudless' and 'starry skies', reducing the poem to a generic statement about beauty without considering the symbolic value of night"
+      ]
+    }
+  },
+  {
+    "id": "l2-014",
+    "level": 2,
+    "author": "William Blake",
+    "source": "Auguries of Innocence",
+    "text": "To see a World in a Grain of Sand / And a Heaven in a Wild Flower.",
+    "thesis": "Blake says big meaning hides in small things. You just have to look properly.",
+    "topics": [
+      "perception",
+      "art"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says we can find the entire world and heaven in small, ordinary things like a grain of sand and a wild flower. It's about appreciating the big picture in tiny details.",
+      "subtle_reading": "The quote highlights the tension between the vastness of 'a World' and 'a Heaven' and the minuteness of 'a Grain of Sand' and 'a Wild Flower', suggesting a collapse of scale and a mystical connection between the macro and the micro. The use of 'a' before each noun emphasizes the idea that any single, small thing can reveal the larger truth.",
+      "key_language": [
+        "a World",
+        "a Grain of Sand",
+        "a Heaven",
+        "a Wild Flower"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is about 'appreciating small things' without exploring the specific contrast between the small and the vast, reducing the quote to a generic 'be more observant' message, or overlooking the spiritual implications of 'a Heaven' in the context of the poem."
+      ]
+    }
+  },
+  {
+    "id": "l2-015",
+    "level": 2,
+    "author": "Walt Whitman",
+    "source": "O Captain! My Captain!",
+    "text": "O Captain! my Captain! our fearful trip is done, / The ship has weather'd every rack, the prize we sought is won.",
+    "thesis": "Whitman makes grief sharper by putting it right next to victory. The trip is won, but the leader is dead.",
+    "topics": [
+      "mortality",
+      "duty"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is saying that a difficult journey is over and they have achieved their goal. The captain has led them to victory.",
+      "subtle_reading": "The use of 'fearful trip' and 'weather'd every rack' suggests that the journey was not just difficult, but also traumatic, and the speaker's tone may be more complex than simple triumph. The word 'won' is also significant as it implies a sense of closure.",
+      "key_language": [
+        "fearful trip",
+        "weather'd every rack",
+        "won"
+      ],
+      "common_traps": [
+        "Simply stating the journey is over without exploring the emotional tone",
+        "Overlooking the potential trauma implied by 'fearful trip' and 'every rack'",
+        "Failing to consider the implications of the prize being 'won'"
+      ]
+    }
+  },
+  {
+    "id": "l2-016",
+    "level": 2,
+    "author": "Langston Hughes",
+    "source": "Harlem",
+    "text": "What happens to a dream deferred? / Does it dry up like a raisin in the sun?",
+    "thesis": "Hughes warns that putting off justice doesn't keep things calm. The dream rots, then it explodes.",
+    "topics": [
+      "race",
+      "hope",
+      "suffering"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote asks what happens when a dream is put off or delayed. It compares a deferred dream to a raisin that dries up in the sun.",
+      "subtle_reading": "The use of 'dries up like a raisin in the sun' suggests that a deferred dream not only withers away, but also becomes shriveled and hardened, implying a loss of vitality and potential for renewal. The comparison also implies a natural process that is both inevitable and devastating.",
+      "key_language": [
+        "deferred",
+        "dry up",
+        "raisin in the sun"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is about the importance of pursuing one's dreams without analyzing the specific language or imagery used",
+        "Focusing only on the literal meaning of 'deferred' without considering its emotional or psychological implications",
+        "Overlooking the significance of the natural imagery, such as the raisin and the sun, in understanding the consequences of a deferred dream"
+      ]
+    }
+  },
+  {
+    "id": "l2-017",
+    "level": 2,
+    "author": "T.S. Eliot",
+    "source": "The Love Song of J. Alfred Prufrock",
+    "text": "I have measured out my life with coffee spoons.",
+    "thesis": "Eliot mocks modern life by measuring it in something tiny. Prufrock's life is small because he never risked anything big.",
+    "topics": [
+      "time",
+      "meaning",
+      "fear"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker feels their life has been dull and uneventful. They have spent their life doing mundane tasks, like measuring with coffee spoons.",
+      "subtle_reading": "The quote suggests the speaker's life is marked by a lack of agency and a reliance on mundane rituals for a sense of control. The use of 'measured out' implies a life that is carefully portioned and predictable.",
+      "key_language": [
+        "measured out",
+        "coffee spoons",
+        "my life"
+      ],
+      "common_traps": [
+        "Simply stating the speaker's life is boring without exploring the implications of the metaphor",
+        "Focusing on the coffee spoons as just a symbol of monotony without considering their role in measuring and portioning",
+        "Overlooking the tension between the precise action of measuring and the speaker's apparent lack of direction in life"
+      ]
+    }
+  },
+  {
+    "id": "l2-018",
+    "level": 2,
+    "author": "T.S. Eliot",
+    "source": "The Hollow Men",
+    "text": "This is the way the world ends / Not with a bang but a whimper.",
+    "thesis": "Eliot says the world ends from exhaustion, not catastrophe. Modern life runs out of fuel.",
+    "topics": [
+      "meaning",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The world will end quietly, not with a dramatic event. The quote suggests a slow and uneventful demise of the world.",
+      "subtle_reading": "The use of 'whimper' instead of a more typical word for a quiet sound implies a world that ends in a state of pathetic and helpless collapse, highlighting the emotional and psychological decay of humanity. The contrast between 'bang' and 'whimper' also underscores the idea that the expected grand finale is replaced by a sad and anticlimactic conclusion.",
+      "key_language": [
+        "Not with a bang",
+        "but a whimper",
+        "ends"
+      ],
+      "common_traps": [
+        "Simply stating the world will end quietly without exploring the emotional implications of 'whimper', misinterpreting 'whimper' as just a synonym for 'quiet', reducing the quote to a generic statement about the apocalypse without considering the poetic context of The Hollow Men"
+      ]
+    }
+  },
+  {
+    "id": "l2-019",
+    "level": 2,
+    "author": "W.B. Yeats",
+    "source": "The Second Coming",
+    "text": "Things fall apart; the centre cannot hold; / Mere anarchy is loosed upon the world.",
+    "thesis": "Yeats says civilization falls apart when its center stops holding. The thing that used to bind people becomes the thing that breaks them.",
+    "topics": [
+      "society",
+      "power"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that when the central authority or order breaks down, chaos and anarchy will follow. It describes a world where things are falling apart and nothing can hold them together.",
+      "subtle_reading": "The use of 'centre' and 'hold' suggests a loss of physical or moral cohesion, implying that the collapse is not just social, but also spiritual or metaphysical. The phrase 'Mere anarchy' is particularly significant, as it implies a kind of empty or unproductive chaos.",
+      "key_language": [
+        "centre",
+        "hold",
+        "Mere anarchy"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'the world is chaotic', without exploring the specific connotations of 'centre' or 'anarchy'.",
+        "Overemphasizing the literal meaning of 'things fall apart' without considering the poetic implications.",
+        "Failing to notice the distinction between 'anarchy' and 'Mere anarchy', and what that distinction reveals about the speaker's tone."
+      ]
+    }
+  },
+  {
+    "id": "l2-020",
+    "level": 2,
+    "author": "Dylan Thomas",
+    "source": "Do not go gentle into that good night",
+    "text": "Do not go gentle into that good night. / Rage, rage against the dying of the light.",
+    "thesis": "Thomas says accepting death calmly is a kind of cowardice. If life mattered, leaving should hurt.",
+    "topics": [
+      "mortality",
+      "courage"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is urging someone not to give up easily when they are close to death. The quote is about fighting against death.",
+      "subtle_reading": "The use of 'rage' twice emphasizes the intensity of the emotion, suggesting that the speaker values passion and defiance over peaceful acceptance. The phrase 'dying of the light' implies that life is not just ending, but also fading away, which makes the rage more understandable.",
+      "key_language": [
+        "go gentle",
+        "rage",
+        "dying of the light"
+      ],
+      "common_traps": [
+        "Simply stating that the poem is about 'not giving up' without analyzing the specific words or imagery used, misinterpreting 'rage' as just anger instead of a passionate refusal to accept death, reducing the poem to a generic 'appreciate life' message"
+      ]
+    }
+  },
+  {
+    "id": "l2-021",
+    "level": 2,
+    "author": "Emily Dickinson",
+    "source": "Tell all the truth",
+    "text": "Tell all the truth but tell it slant— / Success in Circuit lies.",
+    "thesis": "Dickinson says truth told straight blinds the listener. You have to come at it sideways for it to land.",
+    "topics": [
+      "art",
+      "knowledge",
+      "language"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says to always tell the truth, but in a roundabout way. It suggests being honest while also being strategic about how you present the truth.",
+      "subtle_reading": "The quote highlights the tension between directness and indirectness, with 'slant' implying a deliberate withholding or angling of truth to achieve a desired effect. The phrase 'Success in Circuit lies' implies that truth's impact is not just about its content, but about the path it takes to reach its audience.",
+      "key_language": [
+        "Tell it slant",
+        "Success in Circuit lies",
+        "Circuit"
+      ],
+      "common_traps": [
+        "Simply stating that honesty is important without exploring the 'slant' aspect",
+        "Interpreting 'Circuit' as just a synonym for 'path' without considering its connotations of indirectness or evasion",
+        "Focusing on the quote as a straightforward moral maxim rather than a nuanced exploration of truth and communication"
+      ]
+    }
+  },
+  {
+    "id": "l2-022",
+    "level": 2,
+    "author": "Robert Frost",
+    "source": "Mending Wall",
+    "text": "Good fences make good neighbors.",
+    "thesis": "Frost lets the proverb mock itself. The speaker keeps repeating it without knowing why, which shows how old rules outlive their reasons.",
+    "topics": [
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that having clear boundaries and divisions between people can help them get along. It suggests that physical or metaphorical fences can improve relationships.",
+      "subtle_reading": "The quote actually highlights the tension between isolation and community, as the speaker questions the necessity of the fence, implying that the division may be arbitrary or even harmful. The word 'good' is used to irony, as the fence may not be beneficial at all.",
+      "key_language": [
+        "Good",
+        "fences",
+        "neighbors"
+      ],
+      "common_traps": [
+        "Simply using the quote to support a generic claim about the importance of boundaries without considering the poem's context and the speaker's tone",
+        "Assuming the quote is a straightforward moral lesson without examining the potential irony or ambiguity in the word 'good'",
+        "Applying the quote to a completely different situation without analyzing the specific dynamic between the speaker and his neighbor in the poem"
+      ]
+    }
+  },
+  {
+    "id": "l2-023",
+    "level": 2,
+    "author": "Robert Frost",
+    "source": "Fire and Ice",
+    "text": "Some say the world will end in fire, / Some say in ice.",
+    "thesis": "Frost says want and hate destroy people in the same way. Either appetite finishes you.",
+    "topics": [
+      "suffering",
+      "mortality"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote is about two different ways the world could end. It presents two opposing ideas about the end of the world.",
+      "subtle_reading": "The use of 'some say' twice creates a sense of ambiguity and uncertainty, highlighting the speaker's detachment from the two apocalyptic scenarios. The parallel structure of the two lines emphasizes the equal validity of the two opposing views.",
+      "key_language": [
+        "Some say",
+        "fire",
+        "ice"
+      ],
+      "common_traps": [
+        "Simply restating the two options without analyzing their implications or the speaker's tone",
+        "Overlooking the significance of the phrase 'some say' and its effect on the poem's meaning",
+        "Focusing too much on the literal meanings of 'fire' and 'ice' without considering their symbolic significance"
+      ]
+    }
+  },
+  {
+    "id": "l2-024",
+    "level": 2,
+    "author": "William Shakespeare",
+    "source": "Romeo and Juliet",
+    "text": "What's in a name? That which we call a rose / By any other name would smell as sweet.",
+    "thesis": "Shakespeare uses Juliet to expose the cruelty of inherited identity. Names don't carry meaning. People impose it, then die for it.",
+    "topics": [
+      "identity",
+      "language",
+      "love"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says a name doesn't matter, what matters is the thing itself. It claims that a rose would still smell sweet even if it had a different name.",
+      "subtle_reading": "The quote highlights the tension between the arbitrary nature of language and the inherent qualities of an object, using the rose as a symbol to explore the relationship between words and reality. The phrase 'that which we call a rose' suggests that our understanding of the world is filtered through language.",
+      "key_language": [
+        "What's in a name",
+        "that which we call a rose",
+        "By any other name"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'a rose by any other name would smell as sweet' without analyzing the implications, assuming the quote is only about the names of things, not about the nature of language and perception"
+      ]
+    }
+  },
+  {
+    "id": "l2-025",
+    "level": 2,
+    "author": "William Shakespeare",
+    "source": "Julius Caesar",
+    "text": "The fault, dear Brutus, is not in our stars, / But in ourselves, that we are underlings.",
+    "thesis": "Shakespeare strips away the cosmic excuse. We're underlings because we agreed to be, not because the stars made us.",
+    "topics": [
+      "power",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that our problems come from within ourselves, not from outside forces like fate or luck. It claims personal responsibility is key.",
+      "subtle_reading": "The quote also highlights the tension between internal flaws and external circumstances by using the word 'underlings', which suggests a social hierarchy and power dynamic that influences our actions. The phrase 'in ourselves' is tempered by the recognition of being 'underlings', implying that internal flaws may be shaped by external forces.",
+      "key_language": [
+        "underlings",
+        "in ourselves",
+        "our stars"
+      ],
+      "common_traps": [
+        "Simply stating that the quote means 'we are responsible for our own problems' without considering the social context, ignoring the word 'underlings' and its implications, reducing the quote to a generic 'believe in yourself' message without analyzing the interplay between internal and external factors."
+      ]
+    }
+  },
+  {
+    "id": "l2-026",
+    "level": 2,
+    "author": "William Shakespeare",
+    "source": "King Lear",
+    "text": "As flies to wanton boys are we to the gods; / They kill us for their sport.",
+    "thesis": "Shakespeare paints a universe that doesn't hate us. It just doesn't care, which is worse.",
+    "topics": [
+      "suffering",
+      "faith"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that humans are treated by the gods like flies that boys casually kill for fun. It's a comparison between the power of gods over humans and the power of boys over flies.",
+      "subtle_reading": "The quote suggests that the gods' actions are not just cruel, but also arbitrary and driven by boredom, implying a critique of the idea of a benevolent or just divine order. The word 'wanton' specifically implies a sense of reckless and unjustified violence.",
+      "key_language": [
+        "wanton",
+        "for their sport",
+        "kill us"
+      ],
+      "common_traps": [
+        "Simply stating that the quote shows the gods are mean without exploring the implications of 'wanton' and 'sport', reducing the quote to a generic statement about the cruelty of fate, ignoring the specific image of boys killing flies and its connotations of careless violence"
+      ]
+    }
+  },
+  {
+    "id": "l2-027",
+    "level": 2,
+    "author": "John Donne",
+    "source": "Meditation XVII",
+    "text": "No man is an island, entire of itself; every man is a piece of the continent.",
+    "thesis": "Donne says people aren't really separate. The line between you and someone else is surface, not the real shape.",
+    "topics": [
+      "society",
+      "self"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that people are not alone, but are part of a larger community. It claims that individuals are connected to others.",
+      "subtle_reading": "The quote uses geographical imagery to blur the line between individual and collective identity, suggesting that the boundaries between self and others are not fixed. The word 'continent' implies a shared landmass, emphasizing the idea that individual identities are inextricably linked.",
+      "key_language": [
+        "island",
+        "continent",
+        "piece"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'we are all connected' without exploring the specific implications of the island and continent metaphors",
+        "Failing to consider the theological context of the quote and its potential commentary on the nature of humanity and community",
+        "Overemphasizing the individual 'man' without considering the ways in which the quote undermines individual autonomy"
+      ]
+    }
+  },
+  {
+    "id": "l2-028",
+    "level": 2,
+    "author": "Andrew Marvell",
+    "source": "To His Coy Mistress",
+    "text": "Had we but world enough and time, / This coyness, lady, were no crime.",
+    "thesis": "Marvell uses death to push for sex. Limited time makes restraint look like waste.",
+    "topics": [
+      "time",
+      "love",
+      "mortality"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is saying that if they had all the time in the world, the lady's coyness would not be a problem. The quote is about a romantic situation where the speaker wants the lady to give in to his desires.",
+      "subtle_reading": "The speaker uses the phrase 'world enough and time' to reveal the tension between the idealized, infinite time of romantic fantasy and the reality of mortality. The word 'crime' suggests that the lady's coyness is not just a nuisance, but a moral transgression in the face of limited time.",
+      "key_language": [
+        "world enough and time",
+        "coyness",
+        "crime"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'the speaker wants the lady to stop being coy', without analyzing the implications of 'world enough and time'",
+        "Failing to consider the moral connotations of the word 'crime' in this context",
+        "Overlooking the contrast between the idealized time and the reality of mortality"
+      ]
+    }
+  },
+  {
+    "id": "l2-029",
+    "level": 2,
+    "author": "Christina Rossetti",
+    "source": "Remember",
+    "text": "Better by far you should forget and smile / Than that you should remember and be sad.",
+    "thesis": "Rossetti says loving someone after death means letting them go. Don't ruin their lives with your grief.",
+    "topics": [
+      "memory",
+      "love",
+      "mortality"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote suggests it's better to forget painful memories and be happy than to remember them and be sad. It advises forgetting as a way to avoid sadness.",
+      "subtle_reading": "The quote highlights the tension between memory and emotion, implying that the act of remembering is inextricably linked to sadness, and that forgetting is not just a loss of memory, but a loss of emotional pain. The use of 'better by far' also implies a moral judgment on the value of forgetting.",
+      "key_language": [
+        "forget",
+        "remember",
+        "smile",
+        "be sad"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'it's better to forget than remember', without exploring the emotional implications",
+        "Overlooking the moral connotation of 'better by far', and treating the statement as a neutral advice",
+        "Failing to consider the speaker's tone and the potential irony in presenting forgetting as a preferable option"
+      ]
+    }
+  },
+  {
+    "id": "l2-030",
+    "level": 2,
+    "author": "Gerard Manley Hopkins",
+    "source": "Pied Beauty",
+    "text": "Glory be to God for dappled things— / For skies of couple-colour as a brinded cow.",
+    "thesis": "Hopkins praises God for messy things. Glory hides in what isn't clean and matching.",
+    "topics": [
+      "art",
+      "faith",
+      "nature"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker is praising God for things that are multicolored and beautiful. The quote is about appreciating the beauty of nature.",
+      "subtle_reading": "The use of 'dappled things' and 'couple-colour' suggests a fascination with the way contrasting elements can coexist and create a new kind of beauty, highlighting the tension between uniformity and diversity. The comparison of the sky to a 'brinded cow' also underscores the idea that beauty can be found in unexpected and mundane things.",
+      "key_language": [
+        "dappled",
+        "couple-colour",
+        "brinded"
+      ],
+      "common_traps": [
+        "Simply stating that the poem is about the beauty of nature without exploring the specific language and imagery used",
+        "Overlooking the significance of the cow as a symbol and instead focusing only on the sky",
+        "Failing to consider the theological implications of 'Glory be to God' and how it relates to the appreciation of beauty"
+      ]
+    }
+  },
+  {
+    "id": "l2-031",
+    "level": 2,
+    "author": "Walt Whitman",
+    "source": "Song of the Open Road",
+    "text": "Now I see the secret of the making of the best persons. / It is to grow in the open air and to eat and sleep with the earth.",
+    "thesis": "Whitman says you grow into a better person outside. Virtue doesn't happen in living rooms.",
+    "topics": [
+      "nature",
+      "self"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that being outdoors and connected to nature helps people become their best selves. It suggests that a natural and simple way of living is key to personal growth.",
+      "subtle_reading": "The quote highlights the importance of intimacy with the earth, using phrases like 'eat and sleep with the earth', which implies a dissolution of boundaries between the self and nature. This intimacy is what allows for personal growth.",
+      "key_language": [
+        "open air",
+        "eat and sleep with the earth"
+      ],
+      "common_traps": [
+        "Simply stating that nature is good for people without exploring the specific implications of 'growing in the open air', misinterpreting 'best persons' as a fixed or static state rather than a process of growth, reducing the quote to a generic call for 'spending time outside' without considering the earth as an active participant in personal development"
+      ]
+    }
+  },
+  {
+    "id": "l2-032",
+    "level": 2,
+    "author": "Edgar Allan Poe",
+    "source": "The Raven",
+    "text": "And the raven, never flitting, still is sitting, still is sitting / On the pallid bust of Pallas just above my chamber door.",
+    "thesis": "Poe lets grief sit. The bird won't move, and neither will the loss.",
+    "topics": [
+      "suffering",
+      "memory",
+      "mortality"
+    ],
+    "interpretive": {
+      "obvious_reading": "The raven is sitting on a bust above the narrator's door. The quote describes a scene where a raven is perched and not moving.",
+      "subtle_reading": "The use of 'never flitting' and 'still is sitting' creates a sense of eerie stillness, emphasizing the raven's unblinking presence. The word 'pallid' to describe the bust of Pallas adds a sense of deathly pale wisdom looming over the narrator.",
+      "key_language": [
+        "never flitting",
+        "still is sitting",
+        "pallid bust of Pallas"
+      ],
+      "common_traps": [
+        "Simply restating the raven's presence without exploring its symbolic meaning",
+        "Failing to notice the contrast between the raven's stillness and the expected behavior of a bird",
+        "Overlooking the significance of Pallas, the Greek goddess of wisdom, in the context of the poem"
+      ]
+    }
+  },
+  {
+    "id": "l2-033",
+    "level": 2,
+    "author": "Henry Wadsworth Longfellow",
+    "source": "A Psalm of Life",
+    "text": "Lives of great men all remind us / We can make our lives sublime.",
+    "thesis": "Longfellow says great lives aren't accidents. They're proof of what any of us could do.",
+    "topics": [
+      "meaning",
+      "ambition"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that great men's lives inspire us to make our own lives better. It's about being motivated by others' greatness.",
+      "subtle_reading": "The quote uses 'remind us' to suggest that the potential for a sublime life is already within us, and great men's lives simply prompt us to realize it. The word 'sublime' implies a specific kind of excellence that is both beautiful and powerful.",
+      "key_language": [
+        "remind us",
+        "sublime",
+        "great men"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'we should try to be great like great men', without exploring the implications of 'remind us'.",
+        "Overlooking the connotation of 'sublime' and reducing it to a generic term for 'good' or 'successful'.",
+        "Focusing only on the 'great men' and ignoring the universal 'us' that the quote addresses."
+      ]
+    }
+  },
+  {
+    "id": "l2-034",
+    "level": 2,
+    "author": "Robert Burns",
+    "source": "To a Mouse",
+    "text": "The best-laid schemes of mice and men / Go often awry.",
+    "thesis": "Burns puts humans and mice on the same level. Being smart doesn't save you from chance.",
+    "topics": [
+      "meaning",
+      "illusion"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that even the best plans can go wrong. It says that mice and men both have plans that often fail.",
+      "subtle_reading": "The quote highlights the universality of failure by comparing the plans of mice and men, implying that the capacity for error is a shared aspect of existence. The use of 'best-laid' emphasizes the irony that even careful planning is not enough to prevent mistakes.",
+      "key_language": [
+        "best-laid",
+        "mice and men",
+        "Go often awry"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'things don't always work out', without exploring the comparison between mice and men",
+        "Focusing only on human failure and ignoring the inclusion of mice",
+        "Using the quote to make a generic statement about 'planning' without considering the poetic language and its implications"
+      ]
+    }
+  },
+  {
+    "id": "l2-035",
+    "level": 2,
+    "author": "John Milton",
+    "source": "Paradise Lost",
+    "text": "The mind is its own place, and in itself / Can make a Heaven of Hell, a Hell of Heaven.",
+    "thesis": "Milton hands Satan the wildest claim in the poem: the mind alone decides what counts as heaven or hell. It's his power and his prison.",
+    "topics": [
+      "perception",
+      "freedom",
+      "suffering"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that a person's mind can create its own reality, making a good or bad situation depending on their perspective. It claims that the mind has the power to transform any place into heaven or hell.",
+      "subtle_reading": "The quote highlights the mind's ability to invert expectations, turning a place typically thought of as hellish into a heaven, and vice versa, suggesting that moral judgments are not fixed. The use of 'Can make a Heaven of Hell, a Hell of Heaven' implies a dynamic and subjective relationship between the mind and its environment.",
+      "key_language": [
+        "its own place",
+        "Can make a Heaven of Hell",
+        "a Hell of Heaven"
+      ],
+      "common_traps": [
+        "Simply stating that the mind is powerful without analyzing the specific implications of the heaven/hell dichotomy",
+        "Overlooking the symmetry of the phrase and its suggestion that the mind's power is both creative and destructive",
+        "Failing to consider the theological context of the quote and its potential commentary on the nature of evil and free will"
+      ]
+    }
+  },
+  {
+    "id": "l2-036",
+    "level": 2,
+    "author": "Alfred, Lord Tennyson",
+    "source": "Ulysses",
+    "text": "To strive, to seek, to find, and not to yield.",
+    "thesis": "Tennyson glorifies the verbs. Stop moving and you might as well already be dead.",
+    "topics": [
+      "ambition",
+      "meaning"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote is about persevering and never giving up. It encourages people to keep striving and seeking until they find what they're looking for.",
+      "subtle_reading": "The quote's use of infinitive verbs creates a sense of continuous action, suggesting that the journey itself is the goal, not just the destination. The phrase 'and not to yield' implies a constant resistance to external forces.",
+      "key_language": [
+        "to strive",
+        "to seek",
+        "to find",
+        "not to yield"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'never give up' without analyzing the verb choices",
+        "Failing to consider the context of Ulysses' character and his motivations",
+        "Overlooking the tension between the active verbs and the negative 'not to yield'"
+      ]
+    }
+  },
+  {
+    "id": "l2-037",
+    "level": 2,
+    "author": "Matthew Arnold",
+    "source": "Dover Beach",
+    "text": "And we are here as on a darkling plain / Swept with confused alarms of struggle and flight.",
+    "thesis": "Arnold shows modern life as a battle without sides. Faith is gone, but the fighting hasn't stopped.",
+    "topics": [
+      "faith",
+      "meaning",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker describes a scene of chaos and turmoil, suggesting a world in disarray. The quote sets a somber and ominous tone, implying a sense of uncertainty and fear.",
+      "subtle_reading": "The use of 'darkling' to describe the plain creates a sense of gradual loss of light, implying a decline from a previous state of clarity or understanding. The phrase 'confused alarms' suggests that the struggle and flight are not just chaotic, but also disorienting and unclear in their purpose or direction.",
+      "key_language": [
+        "darkling",
+        "confused alarms",
+        "struggle and flight"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is 'sad' or 'describing a bad situation' without analyzing the specific words or imagery, misinterpreting 'darkling' as merely 'dark' without considering its connotations of fading light, reducing the quote to a generic statement about 'war' or 'conflict' without considering the unique language and imagery used."
+      ]
+    }
+  },
+  {
+    "id": "l2-038",
+    "level": 2,
+    "author": "Sara Teasdale",
+    "source": "There Will Come Soft Rains",
+    "text": "And not one will know of the war, not one / Will care at last when it is done.",
+    "thesis": "Teasdale says nature won't notice when we kill ourselves. Our wars only matter to us.",
+    "topics": [
+      "nature",
+      "society",
+      "mortality"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that after a war is over, nobody will remember or care about it. It claims that the war will be forgotten.",
+      "subtle_reading": "The use of 'not one' twice emphasizes the totality of the war's erasure, suggesting a complete lack of legacy or impact. The phrase 'at last' also implies a sense of finality and irreversibility to this forgetting.",
+      "key_language": [
+        "not one",
+        "at last",
+        "when it is done"
+      ],
+      "common_traps": [
+        "Simply stating the war will be forgotten without analyzing the language used to convey that idea",
+        "Focusing only on the literal meaning of 'war' without considering its symbolic or metaphorical implications",
+        "Overlooking the emotional tone and implications of the phrase 'at last'"
+      ]
+    }
+  },
+  {
+    "id": "l2-039",
+    "level": 2,
+    "author": "Carl Sandburg",
+    "source": "Fog",
+    "text": "The fog comes / on little cat feet.",
+    "thesis": "Sandburg makes fog feel gentle and a little dangerous. A cat moves in close before you see it.",
+    "topics": [
+      "nature",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote describes fog as moving quietly and lightly, like a cat. It compares the fog to a cat's gentle footsteps.",
+      "subtle_reading": "The use of 'little cat feet' to describe the fog's movement suggests a sense of unexpected gentleness, implying that the fog's power is not in its loudness or force, but in its quiet, creeping presence. The phrase also creates a sense of personification, giving the fog a feline quality that is both eerie and fascinating.",
+      "key_language": [
+        "little cat feet",
+        "comes",
+        "on"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is 'poetic' or 'descriptive' without analyzing the specific language choices, such as the use of 'little cat feet'.",
+        "Overemphasizing the literal meaning of 'fog' without considering the symbolic or metaphorical implications of the comparison.",
+        "Failing to consider the tone and atmosphere created by the quote's language and imagery."
+      ]
+    }
+  },
+  {
+    "id": "l2-040",
+    "level": 2,
+    "author": "William Carlos Williams",
+    "source": "The Red Wheelbarrow",
+    "text": "so much depends / upon / a red wheel / barrow.",
+    "thesis": "Williams says the wheelbarrow matters because the poem looks at it. Attention itself is the argument.",
+    "topics": [
+      "perception",
+      "art"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says a lot is dependent on a red wheelbarrow, implying its importance. The speaker claims that many things rely on this ordinary object.",
+      "subtle_reading": "The quote's line breaks and enjambment highlight the tension between the ordinary and the extraordinary, as the pause after 'so much depends' creates an expectation that is subverted by the mundane 'a red wheel / barrow'. The syntax itself enacts the dependence of meaning on the smallest details.",
+      "key_language": [
+        "so much depends",
+        "a red wheel",
+        "upon",
+        "/"
+      ],
+      "common_traps": [
+        "Simply stating that the wheelbarrow is important without analyzing the poem's form, Restating the quote without considering the implications of the line breaks, Overlooking the significance of the word 'upon' in establishing the relationship between the dependencies and the wheelbarrow"
+      ]
+    }
+  },
+  {
+    "id": "l3-001",
+    "level": 3,
+    "author": "Friedrich Nietzsche",
+    "source": "Beyond Good and Evil",
+    "text": "He who fights with monsters should look to it that he himself does not become a monster. And when you gaze long into an abyss, the abyss also gazes into you.",
+    "thesis": "Nietzsche warns that fighting evil changes you. Looking too long alters the looker.",
+    "topics": [
+      "morality",
+      "perception",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote warns that fighting against evil can turn you into what you're fighting against. It also says that looking deeply into darkness can change you.",
+      "subtle_reading": "The quote suggests a blurring of boundaries between the self and the abyss, implying that the act of observation is not a neutral one, but rather a reciprocal process where the observer is also observed and potentially transformed. The use of 'gazes' implies a mutual and equal exchange.",
+      "key_language": [
+        "monsters",
+        "abyss",
+        "gazes into you"
+      ],
+      "common_traps": [
+        "Simply restating the quote as a warning about the dangers of evil without exploring the reciprocal nature of the gaze",
+        "Overlooking the implication that the abyss is an active agent that 'gazes into you', rather than just a passive void",
+        "Failing to consider the philosophical implications of the self being transformed by the act of observation"
+      ]
+    }
+  },
+  {
+    "id": "l3-002",
+    "level": 3,
+    "author": "Søren Kierkegaard",
+    "source": "Journals",
+    "text": "Life can only be understood backwards; but it must be lived forwards.",
+    "thesis": "Kierkegaard names a trap. You can only make sense of life looking back, but you have to live it forward. So you act half-blind.",
+    "topics": [
+      "time",
+      "knowledge",
+      "meaning"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that we can only make sense of life by looking back on it, but we have to experience it as it happens. It's saying that hindsight is how we understand life.",
+      "subtle_reading": "The quote highlights the tension between reflection and action by using the word 'but', which suggests that understanding life backwards and living it forwards are not just sequential, but also opposing forces. The use of 'must' also implies a sense of necessity and obligation to live life in the present.",
+      "key_language": [
+        "backwards",
+        "but",
+        "must"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'hindsight is 20/20' without exploring the tension between reflection and action",
+        "Focusing only on the 'understood backwards' part without considering the 'lived forwards' part",
+        "Using the quote to support a generic claim about the importance of planning for the future without analyzing the specific language"
+      ]
+    }
+  },
+  {
+    "id": "l3-003",
+    "level": 3,
+    "author": "Marcus Aurelius",
+    "source": "Meditations",
+    "text": "You have power over your mind—not outside events. Realize this, and you will find strength.",
+    "thesis": "Marcus Aurelius says strength starts when you stop trying to control what was never yours.",
+    "topics": [
+      "freedom",
+      "courage",
+      "self"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says we control our thoughts, not external events, and this gives us strength. It's about having personal power over our minds.",
+      "subtle_reading": "The quote implies a distinction between inner and outer realms, with 'mind' being the site of true agency, and 'realize this' suggests a moment of recognition is necessary to access this inner power. The word 'strength' is specifically chosen to imply resilience.",
+      "key_language": [
+        "mind",
+        "not outside events",
+        "realize this"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'we are in control of our thoughts', without exploring the implications of 'not outside events'",
+        "Overlooking the importance of 'realize this' as a call to action, rather than just a statement of fact",
+        "Failing to consider what kind of 'strength' is being referred to, and how it relates to the inner/outer distinction"
+      ]
+    }
+  },
+  {
+    "id": "l3-004",
+    "level": 3,
+    "author": "Heraclitus",
+    "source": "Fragments",
+    "text": "No man ever steps in the same river twice, for it's not the same river and he's not the same man.",
+    "thesis": "Heraclitus shows identity itself as flowing. Calling the river the same is a trick of language.",
+    "topics": [
+      "identity",
+      "time",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that everything is constantly changing, including people and their surroundings. It's saying that nothing stays the same over time.",
+      "subtle_reading": "The quote highlights the reciprocal nature of change, where the river's transformation is mirrored by the man's, suggesting a deep connection between the individual and their environment. This is shown through the use of 'same' to emphasize the dual change.",
+      "key_language": [
+        "same river",
+        "same man",
+        "for it's not"
+      ],
+      "common_traps": [
+        "Simply stating that 'change is constant' without exploring the relationship between the man and the river",
+        "Focusing only on the river as a symbol of change, ignoring the man's transformation",
+        "Using the quote to make a generic statement about the passage of time without analyzing the specific wording"
+      ]
+    }
+  },
+  {
+    "id": "l3-005",
+    "level": 3,
+    "author": "Lao Tzu",
+    "source": "Tao Te Ching",
+    "text": "When I let go of what I am, I become what I might be.",
+    "thesis": "Lao Tzu says holding onto who you are blocks who you could become.",
+    "topics": [
+      "identity",
+      "freedom"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that if you let go of your current self, you can become something new and potentially better. It's about self-improvement through release.",
+      "subtle_reading": "The quote highlights the tension between a fixed identity and potentiality, suggesting that the act of letting go is not just about personal growth, but about embracing the fluidity of self. The phrase 'what I am' is set against 'what I might be', implying a constant negotiation between being and becoming.",
+      "key_language": [
+        "let go",
+        "what I am",
+        "what I might be"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'change is good' without exploring the paradox of identity, misinterpreting 'letting go' as a purely negative act of abandonment rather than a transformative one, reducing the quote to a vague 'be your best self' mantra without considering the philosophical context of the Tao Te Ching"
+      ]
+    }
+  },
+  {
+    "id": "l3-006",
+    "level": 3,
+    "author": "Confucius",
+    "source": "Analects",
+    "text": "The man who moves a mountain begins by carrying away small stones.",
+    "thesis": "Confucius says huge things get done by people willing to do small boring things forever.",
+    "topics": [
+      "ambition",
+      "courage"
+    ],
+    "interpretive": {
+      "obvious_reading": "This quote means that to accomplish something big, you need to start with small steps. It's about breaking down a large task into manageable parts.",
+      "subtle_reading": "The quote highlights the importance of incremental and repetitive action, as implied by 'carrying away small stones', suggesting that progress is made through persistent and diligent effort rather than a single grand gesture.",
+      "key_language": [
+        "small stones",
+        "carrying away",
+        "begins by"
+      ],
+      "common_traps": [
+        "Simply stating that the quote is about 'starting small' without exploring the implications of the stone-carrying metaphor",
+        "Overemphasizing the mountain as the goal, rather than the process of moving it",
+        "Failing to consider the role of repetition and persistence in the quote's message"
+      ]
+    }
+  },
+  {
+    "id": "l3-007",
+    "level": 3,
+    "author": "Albert Camus",
+    "source": "The Myth of Sisyphus",
+    "text": "One must imagine Sisyphus happy.",
+    "thesis": "Camus says meaning is something you make. Sisyphus's joy is a refusal to let the universe win.",
+    "topics": [
+      "meaning",
+      "freedom"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote suggests that Sisyphus, a figure who is cursed to eternally push a rock up a hill, is content with his situation. It implies that one can find happiness despite being in a difficult or never-ending task.",
+      "subtle_reading": "The quote's use of 'imagine' instead of 'is' or 'was' implies that Sisyphus's happiness is not a given, but rather a choice that the reader must actively envision, highlighting the role of perception in creating one's own happiness. The word 'must' also adds a sense of urgency and necessity to this imaginative act.",
+      "key_language": [
+        "imagine",
+        "must",
+        "happy"
+      ],
+      "common_traps": [
+        "Simply stating that Sisyphus is happy without exploring the implications of the word 'imagine', misinterpreting the quote as a straightforward statement about Sisyphus's emotional state, assuming the quote is only about Sisyphus and not about the reader's role in imagining his happiness"
+      ]
+    }
+  },
+  {
+    "id": "l3-008",
+    "level": 3,
+    "author": "Jean-Paul Sartre",
+    "source": "No Exit",
+    "text": "Hell is other people.",
+    "thesis": "Sartre moves hell out of theology and into the dinner table. We torture each other by looking.",
+    "topics": [
+      "society",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that other people can make our lives miserable. It claims that the worst kind of suffering is caused by others.",
+      "subtle_reading": "The quote suggests that hell is not just the presence of others, but our awareness of being seen and judged by them, implying a loss of freedom and autonomy. This is reinforced by the word 'other', which highlights the inherent conflict between individuality and social interaction.",
+      "key_language": [
+        "Hell",
+        "other people",
+        "other"
+      ],
+      "common_traps": [
+        "Simply stating that people can be annoying or mean, without exploring the existential implications of the quote",
+        "Assuming the quote is about physical presence, rather than the psychological impact of being with others",
+        "Failing to consider the philosophical context of Sartre's concept of 'bad faith' and its relation to human interaction"
+      ]
+    }
+  },
+  {
+    "id": "l3-009",
+    "level": 3,
+    "author": "Simone de Beauvoir",
+    "source": "The Second Sex",
+    "text": "One is not born, but rather becomes, a woman.",
+    "thesis": "Beauvoir splits biology from role. You aren't born a woman. The culture trains you into one.",
+    "topics": [
+      "gender",
+      "society",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that being a woman is not something you are born with, but something that develops over time. It suggests that gender is not innate, but rather acquired through experience and socialization.",
+      "subtle_reading": "The quote's use of 'becomes' implies a process of transformation, highlighting the ways in which societal expectations and norms shape one's identity as a woman. The phrase 'one is not born' also underscores the idea that there is no essential or inherent quality of being a woman.",
+      "key_language": [
+        "not born",
+        "becomes",
+        "a woman"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'gender is a social construct' without exploring the implications of 'becoming', misinterpreting 'becomes' as a solely voluntary process, reducing the quote to a simplistic 'nature vs nurture' debate"
+      ]
+    }
+  },
+  {
+    "id": "l3-010",
+    "level": 3,
+    "author": "Hannah Arendt",
+    "source": "Eichmann in Jerusalem",
+    "text": "The sad truth is that most evil is done by people who never make up their minds to be good or evil.",
+    "thesis": "Arendt says most evil comes from people who never picked a side. Refusing to think is more dangerous than choosing wrong.",
+    "topics": [
+      "morality",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "Most evil is done by people who don't intentionally choose to be good or evil. The quote claims that evil actions are often committed by people without a clear moral intention.",
+      "subtle_reading": "The quote highlights the danger of moral ambiguity and the lack of conscious decision-making, suggesting that evil can be a result of thoughtlessness rather than malice. The phrase 'never make up their minds' implies a failure of critical thinking and moral agency.",
+      "key_language": [
+        "never make up their minds",
+        "good or evil",
+        "sad truth"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'evil is often unintentional' without exploring the implications of moral thoughtlessness",
+        "Focusing solely on the idea that evil people are simply 'bad' without considering the role of indifference or lack of decision-making",
+        "Overlooking the significance of the phrase 'sad truth' and its suggestion that this reality is regrettable and worthy of attention"
+      ]
+    }
+  },
+  {
+    "id": "l3-011",
+    "level": 3,
+    "author": "Ludwig Wittgenstein",
+    "source": "Tractatus",
+    "text": "The limits of my language mean the limits of my world.",
+    "thesis": "Wittgenstein says what you can't say, you can't think. Language isn't a description of your world. It's the wall.",
+    "topics": [
+      "language",
+      "knowledge"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that the words we have to describe things limit what we can think and understand about the world. It's saying our language restricts our perception of reality.",
+      "subtle_reading": "The quote suggests that the boundaries of language are not just reflective of the world, but actually constitutive of it, implying that our reality is shaped by the linguistic categories we use to describe it. The word 'mean' here implies a direct equivalence between linguistic and worldly limits.",
+      "key_language": [
+        "my language",
+        "mean",
+        "limits of my world"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'language affects thought' without exploring the implications of 'mean' as a term of equivalence",
+        "Assuming 'limits' refers only to individual knowledge rather than the collective or shared nature of language and reality",
+        "Failing to consider how the quote's use of 'my' language might imply a subjective or personal construction of reality"
+      ]
+    }
+  },
+  {
+    "id": "l3-012",
+    "level": 3,
+    "author": "Michel Foucault",
+    "source": "Discipline and Punish",
+    "text": "Visibility is a trap.",
+    "thesis": "Foucault flips the Enlightenment. Being seen doesn't free you. It controls you, because you start watching yourself.",
+    "topics": [
+      "power",
+      "society",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means being visible or noticeable can be bad for you. It's saying that being seen is a problem.",
+      "subtle_reading": "The quote suggests that visibility is not just a state of being seen, but a mechanism of control, where being visible implies being subject to power and surveillance. The word 'trap' implies a sense of inevitability and inescapability.",
+      "key_language": [
+        "Visibility",
+        "trap",
+        "is a"
+      ],
+      "common_traps": [
+        "Simply stating that being visible is bad without exploring the power dynamics implied by the quote",
+        "Assuming 'trap' is just a metaphor for a bad situation, rather than a specific mechanism of control",
+        "Focusing on individual visibility rather than the systemic implications of visibility as a trap"
+      ]
+    }
+  },
+  {
+    "id": "l3-013",
+    "level": 3,
+    "author": "James Baldwin",
+    "source": "Notes of a Native Son",
+    "text": "Not everything that is faced can be changed, but nothing can be changed until it is faced.",
+    "thesis": "Baldwin says ignoring something doesn't fix it. You can't even start until you stop pretending.",
+    "topics": [
+      "race",
+      "courage",
+      "morality"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means we have to acknowledge a problem before we can fix it. It's about facing reality to make a change.",
+      "subtle_reading": "The quote highlights the tension between the act of facing and the act of changing, suggesting that confrontation is a necessary but not sufficient condition for transformation. The use of 'faced' and 'changed' as parallel actions reveals a nuanced understanding of agency and power.",
+      "key_language": [
+        "faced",
+        "changed",
+        "until"
+      ],
+      "common_traps": [
+        "Simply stating that 'problems need to be acknowledged' without exploring the implications of the quote's conditional structure",
+        "Overlooking the quote's emphasis on the limitations of change by only focusing on the importance of facing reality",
+        "Reducing the quote to a simplistic 'awareness leads to action' formula without considering the complexities of the relationship between facing and changing"
+      ]
+    }
+  },
+  {
+    "id": "l3-014",
+    "level": 3,
+    "author": "Toni Morrison",
+    "source": "Beloved",
+    "text": "Freeing yourself was one thing; claiming ownership of that freed self was another.",
+    "thesis": "Morrison says being legally free isn't the same as belonging to yourself. The second one is harder.",
+    "topics": [
+      "freedom",
+      "race",
+      "identity"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote means that becoming free is one step, but truly owning and embracing that freedom is a separate and more complex process. It's about the difference between freedom and self-acceptance.",
+      "subtle_reading": "The quote highlights the tension between liberation and identity, suggesting that freedom can be a hollow concept if not accompanied by a sense of self-possession and autonomy. The use of 'claiming ownership' implies a deliberate and active process of self-definition.",
+      "key_language": [
+        "Freeing yourself",
+        "claiming ownership",
+        "that freed self"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'freedom is not enough', without exploring the nuances of 'claiming ownership'",
+        "Overemphasizing the first part of the quote and neglecting the significance of 'that freed self'",
+        "Interpreting the quote as only applying to physical freedom, rather than emotional or psychological liberation"
+      ]
+    }
+  },
+  {
+    "id": "l3-015",
+    "level": 3,
+    "author": "Virginia Woolf",
+    "source": "A Room of One's Own",
+    "text": "A woman must have money and a room of her own if she is to write fiction.",
+    "thesis": "Woolf says art needs money and space. The pure-spirit version of creativity hides who actually gets to make it.",
+    "topics": [
+      "gender",
+      "art",
+      "freedom"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says women need financial independence and a private space to be writers. It claims women must have two things to write fiction: money and a room.",
+      "subtle_reading": "The quote uses 'a room of her own' to suggest that women's writing requires not just physical space, but also a sense of ownership and autonomy. The word 'her own' implies a need for self-defined boundaries.",
+      "key_language": [
+        "money",
+        "a room of her own",
+        "if she is to write fiction"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'women need independence to write', without exploring what 'a room of her own' specifically implies",
+        "Focusing only on the literal room, without considering the symbolic importance of ownership and autonomy",
+        "Overlooking the conditional 'if she is to write fiction', which frames writing as a specific goal requiring specific conditions"
+      ]
+    }
+  },
+  {
+    "id": "l3-016",
+    "level": 3,
+    "author": "Franz Kafka",
+    "source": "The Trial",
+    "text": "It's only because of their stupidity that they're able to be so sure of themselves.",
+    "thesis": "Kafka says confidence shrinks as understanding grows. The sure people are the ones who haven't looked hard enough.",
+    "topics": [
+      "knowledge",
+      "perception"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that people are sure of themselves because they are stupid. It claims stupidity leads to overconfidence.",
+      "subtle_reading": "The quote highlights the paradox of certainty, suggesting that those who are most confident are also the most oblivious to complexity. The word 'only' implies a causal link between stupidity and certainty.",
+      "key_language": [
+        "stupidity",
+        "so sure",
+        "only"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'stupid people are confident' without exploring the irony or paradox, misinterpreting 'stupidity' as a fixed trait rather than a potential state of mind, assuming the quote is a straightforward attack on confidence rather than a commentary on the nature of certainty"
+      ]
+    }
+  },
+  {
+    "id": "l3-017",
+    "level": 3,
+    "author": "Jorge Luis Borges",
+    "source": "Labyrinths",
+    "text": "I have always imagined that Paradise will be a kind of library.",
+    "thesis": "Borges says heaven isn't pleasure. It's being able to read everything.",
+    "topics": [
+      "knowledge",
+      "meaning"
+    ],
+    "interpretive": {
+      "obvious_reading": "The speaker thinks Paradise is like a library. The quote says Paradise is a kind of library.",
+      "subtle_reading": "The quote suggests a connection between knowledge and the afterlife by using the word 'library' to describe Paradise, implying that ultimate happiness is found in learning and books. The word 'always imagined' shows the speaker's long-held fascination with this idea.",
+      "key_language": [
+        "Paradise",
+        "library",
+        "always imagined"
+      ],
+      "common_traps": [
+        "Simply stating that the speaker likes libraries without exploring the implications of the comparison",
+        "Failing to consider the significance of 'always imagined' in understanding the speaker's perspective",
+        "Not analyzing why the speaker chooses 'library' specifically to describe Paradise"
+      ]
+    }
+  },
+  {
+    "id": "l3-018",
+    "level": 3,
+    "author": "Italo Calvino",
+    "source": "Invisible Cities",
+    "text": "The inferno of the living is not something that will be; if there is one, it is what is already here.",
+    "thesis": "Calvino refuses to put hell in the future. It's already running, and we keep it open by not noticing.",
+    "topics": [
+      "morality",
+      "perception",
+      "society"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says that hell is already present in our current world. It claims that the worst suffering is not something to come, but something we are already experiencing.",
+      "subtle_reading": "The quote suggests a blurring of the lines between the concept of a future, apocalyptic hell and the present moment, implying that our perception of time and suffering is what creates the inferno. The use of 'if there is one' introduces ambiguity about the nature of this inferno.",
+      "key_language": [
+        "inferno of the living",
+        "if there is one",
+        "what is already here"
+      ],
+      "common_traps": [
+        "Simply stating that the quote means 'hell is now' without exploring the implications of 'the inferno of the living' as a concept, Restating the quote without analyzing the conditional 'if there is one', Failing to consider how the phrase 'what is already here' challenges traditional notions of time and suffering"
+      ]
+    }
+  },
+  {
+    "id": "l3-019",
+    "level": 3,
+    "author": "Albert Einstein",
+    "source": "attributed",
+    "text": "The most incomprehensible thing about the universe is that it is comprehensible.",
+    "thesis": "Einstein says the strangest thing isn't how complex the universe is. It's that our minds can grasp it at all.",
+    "topics": [
+      "knowledge",
+      "meaning"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says the universe is strange because we can understand it. It's saying that it's weird that humans can make sense of the universe.",
+      "subtle_reading": "The quote highlights the tension between the expected unknowability of the universe and its actual susceptibility to human comprehension, implying a deep connection between the universe and human thought. This is shown through the word choice of 'incomprehensible' being directly tied to 'comprehensible'.",
+      "key_language": [
+        "incomprehensible",
+        "comprehensible",
+        "it is"
+      ],
+      "common_traps": [
+        "Simply stating that the universe is mysterious without exploring the relationship between human understanding and the universe's nature",
+        "Focusing only on the idea that the universe is knowable without considering the implications of this knowability",
+        "Overlooking the quote's self-referential structure, where the universe's comprehensibility is what makes it incomprehensible"
+      ]
+    }
+  },
+  {
+    "id": "l3-020",
+    "level": 3,
+    "author": "Carl Sagan",
+    "source": "Pale Blue Dot",
+    "text": "We are made of star-stuff. We are a way for the cosmos to know itself.",
+    "thesis": "Sagan says people are the way the universe sees itself. Without us, matter is just matter.",
+    "topics": [
+      "meaning",
+      "nature"
+    ],
+    "interpretive": {
+      "obvious_reading": "The quote says humans are connected to the universe and are part of it. It claims we are made from the same material as stars.",
+      "subtle_reading": "The quote suggests a reciprocal relationship between humans and the cosmos, where the universe is not just our origin, but also something that can gain self-awareness through us. The phrase 'know itself' implies a level of cosmic consciousness.",
+      "key_language": [
+        "star-stuff",
+        "know itself",
+        "cosmos"
+      ],
+      "common_traps": [
+        "Simply restating the quote as 'we are all connected' without exploring the implications of cosmic self-awareness",
+        "Overemphasizing the scientific fact of stardust composition without considering the philosophical claim",
+        "Reducing the quote to a vague statement about 'oneness with nature' without examining the specific language used"
+      ]
+    }
+  }
+]
